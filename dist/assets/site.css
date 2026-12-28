@@ -218,7 +218,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cu
   text-decoration:none;
 }
 .mm-nav .mm-no{font-family:var(--display);font-size:13px;letter-spacing:.06em;color:var(--muted);min-width:22px}
-.mm-nav .mm-label{font-family:var(--serif);font-weight:500;font-size:clamp(24px,6.4vw,30px);line-height:1.2}
+.mm-nav .mm-label{font-family:var(--serif);font-weight:500;font-size:clamp(20px,5.1vw,26px);line-height:1.2}
 .mm-nav .mm-en{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.2em;color:var(--muted)}
 .mm-foot{margin-top:auto;padding-top:36px;display:grid;gap:18px}
 .mm-reserve{width:100%}
