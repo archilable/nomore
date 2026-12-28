@@ -510,7 +510,7 @@ class Site:
     </div>
     <div class="footer-bottom">
       <div class="fb-group">
-        <span class="f-curated">{esc(t["curated"])}</span>
+        <a class="f-curated" href="https://archilable.com" target="_blank" rel="noopener">{esc(t["curated"])}</a>
         <span class="f-design">{esc(t["design"])}</span>
       </div>
       <div class="fb-group">
@@ -739,7 +739,7 @@ class Site:
   </div>
   <footer class="nf-footer">
     <div class="wrap">
-      <span>curated with ARCHILABLE</span>
+      <a href="https://archilable.com" target="_blank" rel="noopener">curated with ARCHILABLE</a>
       <span>Yeonhui-dong, Seodaemun-gu, Seoul</span>
     </div>
   </footer>
@@ -842,6 +842,7 @@ class Site:
         line.append(f"- STAYFOLIO EN: {sf['en']}")
         line.append(f"- STAYFOLIO JP: {sf['ja']}")
         line.append(f"- Instagram: {d['links']['instagram']}")
+        line.append("- Curated with ARCHILABLE: https://archilable.com")
         line.append(f"- Archive (DESIGNTRIP): {d['links']['blog']}")
         line.append(f"- Sitemap: {self.domain}/sitemap.xml")
         line.append("")

@@ -551,7 +551,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cu
 .footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:20px;border-top:1px solid var(--line-strong);font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:.1em;color:var(--muted)}
 .footer-bottom .fb-group{display:flex;flex-wrap:wrap;gap:8px 24px}
 .footer-bottom .f-design{word-break:keep-all;overflow-wrap:anywhere}
-.footer-bottom .f-curated{color:var(--ink)}
+.footer-bottom a.f-curated{color:var(--ink);text-decoration:none}
+.footer-bottom a.f-curated:hover{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 
 /* ---------- Mobile floating bar ---------- */
 .mobile-bar{display:none}
@@ -619,6 +620,8 @@ html:not(.js) .g-item,html:not(.js) .plan-btn{cursor:default}
 .nf-alt span{display:block}
 .nf-footer{background:var(--stone);padding:22px 0}
 .nf-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:.1em;color:var(--muted)}
+.nf-footer a{text-decoration:none}
+.nf-footer a:hover{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 
 /* ---------- Reveal ---------- */
 .js [data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
