@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:54:38",
+  "generated_at": "2026-12-28T22:45:23",
   "domain": "https://nomore.archilable.com",
   "routes": {
     "ko": "/",
@@ -9,7 +9,7 @@
   "source_grep": {
     "ko": {
       "path": "dist/index.html",
-      "bytes": 42679,
+      "bytes": 43117,
       "checked_strings": [
         "오래된 붉은 벽돌집을,",
         "2층의 nomore wander는 두 분이 머무는 복층 객실입니다",
@@ -25,7 +25,7 @@
     },
     "en": {
       "path": "dist/en/index.html",
-      "bytes": 41536,
+      "bytes": 42017,
       "checked_strings": [
         "An old red-brick house,",
         "The second-floor duplex nomore wande",
@@ -41,7 +41,7 @@
     },
     "ja": {
       "path": "dist/ja/index.html",
-      "bytes": 44592,
+      "bytes": 45155,
       "checked_strings": [
         "古い赤レンガの家を、",
         "2階のnomore wanderは、お二人でお泊まりいただくメゾネットタ",
@@ -642,7 +642,7 @@
           }
         ],
         [
-          "NotoSerifKR-Regular-korean.woff2",
+          "NotoSerifKR-Regular-korean-v2.woff2",
           {
             "status": 200,
             "ct": "font/woff2"
@@ -656,7 +656,7 @@
           }
         ],
         [
-          "Pretendard-Medium-korean.woff2",
+          "Pretendard-Medium-korean-v2.woff2",
           {
             "status": 200,
             "ct": "font/woff2"
@@ -670,7 +670,7 @@
           }
         ],
         [
-          "Pretendard-Regular-korean.woff2",
+          "Pretendard-Regular-korean-v2.woff2",
           {
             "status": 200,
             "ct": "font/woff2"
@@ -689,11 +689,11 @@
         "BodoniModa-latin.woff2",
         "NotoSerifKR-Medium-korean.woff2",
         "NotoSerifKR-Medium-latin.woff2",
-        "NotoSerifKR-Regular-korean.woff2",
+        "NotoSerifKR-Regular-korean-v2.woff2",
         "NotoSerifKR-Regular-latin.woff2",
-        "Pretendard-Medium-korean.woff2",
+        "Pretendard-Medium-korean-v2.woff2",
         "Pretendard-Medium-latin.woff2",
-        "Pretendard-Regular-korean.woff2",
+        "Pretendard-Regular-korean-v2.woff2",
         "Pretendard-Regular-latin.woff2"
       ],
       "bodyFont": "\"Noto Serif KR\", \"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif JP\", serif",
@@ -762,28 +762,28 @@
       "resourceFonts": [
         {
           "name": "BodoniModa-latin.woff2",
-          "transferSize": 24284,
-          "encodedBodySize": 23984
+          "transferSize": 24264,
+          "encodedBodySize": 23964
         },
         {
-          "name": "NotoSerifKR-Regular-korean.woff2",
-          "transferSize": 63300,
-          "encodedBodySize": 63000
-        },
-        {
-          "name": "Pretendard-Regular-korean.woff2",
-          "transferSize": 14800,
-          "encodedBodySize": 14500
-        },
-        {
-          "name": "Pretendard-Medium-korean.woff2",
-          "transferSize": 9384,
-          "encodedBodySize": 9084
+          "name": "NotoSerifKR-Regular-korean-v2.woff2",
+          "transferSize": 63484,
+          "encodedBodySize": 63184
         },
         {
           "name": "Pretendard-Medium-latin.woff2",
           "transferSize": 9664,
           "encodedBodySize": 9364
+        },
+        {
+          "name": "Pretendard-Regular-korean-v2.woff2",
+          "transferSize": 15256,
+          "encodedBodySize": 14956
+        },
+        {
+          "name": "Pretendard-Medium-korean-v2.woff2",
+          "transferSize": 10028,
+          "encodedBodySize": 9728
         },
         {
           "name": "NotoSerifKR-Medium-korean.woff2",
@@ -930,8 +930,8 @@
         },
         {
           "name": "BodoniModa-latin.woff2",
-          "transferSize": 24284,
-          "encodedBodySize": 23984
+          "transferSize": 24264,
+          "encodedBodySize": 23964
         },
         {
           "name": "Pretendard-Regular-latin.woff2",
@@ -966,7 +966,7 @@
           }
         ],
         [
-          "NotoSerifJP-Regular.woff2",
+          "NotoSerifJP-Regular-v2.woff2",
           {
             "status": 200,
             "ct": "font/woff2"
@@ -1004,7 +1004,7 @@
       "all_200": true,
       "loaded_files": [
         "BodoniModa-latin.woff2",
-        "NotoSerifJP-Regular.woff2",
+        "NotoSerifJP-Regular-v2.woff2",
         "NotoSerifKR-Medium-latin.woff2",
         "NotoSerifKR-Regular-latin.woff2",
         "Pretendard-Medium-latin.woff2",
@@ -1076,13 +1076,13 @@
       "resourceFonts": [
         {
           "name": "BodoniModa-latin.woff2",
-          "transferSize": 24284,
-          "encodedBodySize": 23984
+          "transferSize": 24264,
+          "encodedBodySize": 23964
         },
         {
-          "name": "NotoSerifJP-Regular.woff2",
-          "transferSize": 90076,
-          "encodedBodySize": 89776
+          "name": "NotoSerifJP-Regular-v2.woff2",
+          "transferSize": 90796,
+          "encodedBodySize": 90496
         },
         {
           "name": "NotoSerifKR-Regular-latin.woff2",
@@ -1477,7 +1477,7 @@
         "title": "nomore — nothing is more · 서울 연희동",
         "scrollWidth": 390,
         "innerWidth": 390,
-        "scrollHeight": 10264,
+        "scrollHeight": 10353,
         "mobileBar": true,
         "desktopReserve": false,
         "primaryNav": false,
@@ -1560,7 +1560,7 @@
         "title": "nomore — nothing is more · Yeonhui-dong, Seoul",
         "scrollWidth": 390,
         "innerWidth": 390,
-        "scrollHeight": 10974,
+        "scrollHeight": 11063,
         "mobileBar": true,
         "desktopReserve": false,
         "primaryNav": false,
@@ -1643,7 +1643,7 @@
         "title": "nomore — nothing is more · ソウル 延禧洞",
         "scrollWidth": 390,
         "innerWidth": 390,
-        "scrollHeight": 10634,
+        "scrollHeight": 10723,
         "mobileBar": true,
         "desktopReserve": false,
         "primaryNav": false,
@@ -1824,7 +1824,7 @@
         true
       ],
       "infoTextLen": 986,
-      "bodyTextLen": 4549,
+      "bodyTextLen": 4607,
       "menuBtnDisplay": "none"
     },
     "en": {
@@ -1849,7 +1849,7 @@
         true
       ],
       "infoTextLen": 1890,
-      "bodyTextLen": 8356,
+      "bodyTextLen": 8497,
       "menuBtnDisplay": "none"
     },
     "ja": {
@@ -1874,48 +1874,48 @@
         true
       ],
       "infoTextLen": 913,
-      "bodyTextLen": 4476,
+      "bodyTextLen": 4547,
       "menuBtnDisplay": "none"
     }
   },
   "sizes": {
     "disk_bytes": {
-      "index.html": 42679,
-      "en/index.html": 41536,
-      "ja/index.html": 44592,
+      "index.html": 43117,
+      "en/index.html": 42017,
+      "ja/index.html": 45155,
       "404.html": 2503,
-      "assets/site.css": 38334,
+      "assets/site.css": 38482,
       "assets/app.js": 10433,
       "robots.txt": 75,
       "sitemap.xml": 1719,
-      "llms.txt": 2274,
-      "fonts_all": 266290,
-      "images_all": 3912913,
-      "images_original_26": 3552098,
-      "dist_total": 4377112
+      "llms.txt": 2358,
+      "fonts_all": 268277,
+      "images_all": 3901534,
+      "images_original_26": 3540719,
+      "dist_total": 4369434
     },
     "first_load": {
       "ko": {
         "groups_decoded_bytes": {
-          "html": 42679,
-          "css": 38334,
+          "html": 43117,
+          "css": 38482,
           "js": 10433,
-          "font": 170288,
+          "font": 171552,
           "image": 1142041,
           "other": 0
         },
-        "initial_html_css_js_fonts": 261734,
-        "initial_total_including_loaded_images": 1403775,
+        "initial_html_css_js_fonts": 263584,
+        "initial_total_including_loaded_images": 1405625,
         "loaded_files": {
           "font": [
             "BodoniModa-latin.woff2",
             "NotoSerifKR-Medium-korean.woff2",
             "NotoSerifKR-Medium-latin.woff2",
-            "NotoSerifKR-Regular-korean.woff2",
+            "NotoSerifKR-Regular-korean-v2.woff2",
             "NotoSerifKR-Regular-latin.woff2",
-            "Pretendard-Medium-korean.woff2",
+            "Pretendard-Medium-korean-v2.woff2",
             "Pretendard-Medium-latin.woff2",
-            "Pretendard-Regular-korean.woff2",
+            "Pretendard-Regular-korean-v2.woff2",
             "Pretendard-Regular-latin.woff2"
           ],
           "css": [
@@ -1942,15 +1942,15 @@
       },
       "en": {
         "groups_decoded_bytes": {
-          "html": 41536,
-          "css": 38334,
+          "html": 42017,
+          "css": 38482,
           "js": 10433,
-          "font": 65380,
+          "font": 65360,
           "image": 1142041,
           "other": 0
         },
-        "initial_html_css_js_fonts": 155683,
-        "initial_total_including_loaded_images": 1297724,
+        "initial_html_css_js_fonts": 156292,
+        "initial_total_including_loaded_images": 1298333,
         "loaded_files": {
           "font": [
             "BodoniModa-latin.woff2",
@@ -1983,19 +1983,19 @@
       },
       "ja": {
         "groups_decoded_bytes": {
-          "html": 44592,
-          "css": 38334,
+          "html": 45155,
+          "css": 38482,
           "js": 10433,
-          "font": 155156,
+          "font": 155856,
           "image": 1142041,
           "other": 0
         },
-        "initial_html_css_js_fonts": 248515,
-        "initial_total_including_loaded_images": 1390556,
+        "initial_html_css_js_fonts": 249926,
+        "initial_total_including_loaded_images": 1391967,
         "loaded_files": {
           "font": [
             "BodoniModa-latin.woff2",
-            "NotoSerifJP-Regular.woff2",
+            "NotoSerifJP-Regular-v2.woff2",
             "NotoSerifKR-Medium-latin.woff2",
             "NotoSerifKR-Regular-latin.woff2",
             "Pretendard-Medium-latin.woff2",

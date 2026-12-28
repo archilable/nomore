@@ -509,9 +509,14 @@ class Site:
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="f-curated">{esc(t["curated"])}</span>
-      <span>{esc(t["location"])}</span>
-      <span>{esc(t["copyright"])}</span>
+      <div class="fb-group">
+        <span class="f-curated">{esc(t["curated"])}</span>
+        <span class="f-design">{esc(t["design"])}</span>
+      </div>
+      <div class="fb-group">
+        <span>{esc(t["location"])}</span>
+        <span>{esc(t["copyright"])}</span>
+      </div>
     </div>
   </div>
 </footer>"""
@@ -796,6 +801,7 @@ class Site:
         line.append("## Key facts\n")
         line.append("- Name: nomore (Korean: 노모어)")
         line.append("- Slogan: nothing is more")
+        line.append("- Design: Lee Sangmuk and Jang Yonghae (co-designed during their time at Stayfolio)")
         line.append(
             "- Location: Yeonhui-dong, Seodaemun-gu, Seoul, South Korea. The detailed street "
             "address is shared through Stayfolio after a reservation is confirmed; no street "
@@ -804,12 +810,12 @@ class Site:
         line.append("- Rooms: 2 rooms, each for 2 guests (standard 2 / maximum 2)")
         line.append(
             f"  - {r0['name']} (1F, approx. 41 m²): queen bed, private kitchen and bathroom, "
-            "round dining table, long horizontal windows; rates from KRW 200,000 per night"
+            "round dining table, long horizontal windows; rates from KRW 220,000 per night"
         )
         line.append(
             f"  - {r1['name']} (2F duplex, approx. 44 m², private rooftop): queen bed, island "
             "kitchen, private bathroom, interior stairs, private rooftop deck; rates from "
-            "KRW 250,000 per night"
+            "KRW 270,000 per night"
         )
         line.append(
             f"- Rates: {self.site['priceRange']} per night depending on day and season; "
@@ -870,14 +876,14 @@ def version_of(text: str) -> str:
 REQUIRED_FONTS = (
     "BodoniModa-latin.woff2",
     "NotoSerifKR-Regular-latin.woff2",
-    "NotoSerifKR-Regular-korean.woff2",
+    "NotoSerifKR-Regular-korean-v2.woff2",
     "NotoSerifKR-Medium-latin.woff2",
     "NotoSerifKR-Medium-korean.woff2",
-    "NotoSerifJP-Regular.woff2",
+    "NotoSerifJP-Regular-v2.woff2",
     "Pretendard-Regular-latin.woff2",
-    "Pretendard-Regular-korean.woff2",
+    "Pretendard-Regular-korean-v2.woff2",
     "Pretendard-Medium-latin.woff2",
-    "Pretendard-Medium-korean.woff2",
+    "Pretendard-Medium-korean-v2.woff2",
 )
 
 

@@ -982,14 +982,14 @@ def summarize(report: dict):
             issues.append(f"fonts {lang}")
         loaded = set(f["loaded_files"])
         expected = {
-            "ko": {"BodoniModa-latin.woff2", "NotoSerifKR-Regular-latin.woff2", "NotoSerifKR-Regular-korean.woff2",
+            "ko": {"BodoniModa-latin.woff2", "NotoSerifKR-Regular-latin.woff2", "NotoSerifKR-Regular-korean-v2.woff2",
                    "NotoSerifKR-Medium-latin.woff2", "NotoSerifKR-Medium-korean.woff2",
-                   "Pretendard-Regular-latin.woff2", "Pretendard-Regular-korean.woff2",
-                   "Pretendard-Medium-latin.woff2", "Pretendard-Medium-korean.woff2"},
+                   "Pretendard-Regular-latin.woff2", "Pretendard-Regular-korean-v2.woff2",
+                   "Pretendard-Medium-latin.woff2", "Pretendard-Medium-korean-v2.woff2"},
             "en": {"BodoniModa-latin.woff2", "NotoSerifKR-Regular-latin.woff2", "NotoSerifKR-Medium-latin.woff2",
                    "Pretendard-Regular-latin.woff2", "Pretendard-Medium-latin.woff2"},
             "ja": {"BodoniModa-latin.woff2", "NotoSerifKR-Regular-latin.woff2", "NotoSerifKR-Medium-latin.woff2",
-                   "NotoSerifJP-Regular.woff2", "Pretendard-Regular-latin.woff2", "Pretendard-Medium-latin.woff2"},
+                   "NotoSerifJP-Regular-v2.woff2", "Pretendard-Regular-latin.woff2", "Pretendard-Medium-latin.woff2"},
         }[lang]
         if loaded != expected:
             issues.append(f"font files {lang}: {sorted(loaded ^ expected)}")

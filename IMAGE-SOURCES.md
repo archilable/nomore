@@ -8,7 +8,7 @@
 | `hero-rooftop-dusk.jpg` | 블로그 원본 (묵사마) | https://blog.naver.com/archiry/224381652716 | IMG_1409.JPG | https://mblogthumb-phinf.pstatic.net/MjAyNjA4MThfOTgg/MDAxNzg2OTg0MDgyOTEy.kNbZcuI83RGxWYSwja9rvk_drUwkMcmYAOZwUm6wKSEg.U9b_DNsEGoCLnxcV-7PwVOxgqELRUC_zc8Vw-1R7rL0g.JPEG/IMG_1409.JPG | 966x644 (82 KB) |
 | `story-brick-hillside.jpg` | 스테이폴리오 공식 (공간 이미지) | https://www.stayfolio.com/findstay/nomore | p246841_빈티지1.jpg.jpg | https://images.stayfolio.com/system/pictures/images/000/246/841/original/7d01c60d78b184ddbec11906381e63f8df68504e.jpg | 1200x800 (194 KB) |
 | `story-window-table.jpg` | 블로그 원본 (묵사마) | https://blog.naver.com/archiry/222587615727 | nomore_030.jpg | https://postfiles.pstatic.net/MjAyMTA5MTFfMjc4/MDAxNjMxMzYwODU0NzAx.aGsHO8bisf4J3qF-rH5UJBCLxlVcX4iO7jvyytXC31Yg.YA7trq38Dtf6YgBNCwWx1urp_1Cd3LZ-jHqUHGPLkPYg.JPEG.archiry/nomore_030.jpg | 966x725 (61 KB) |
-| `hour-morning.jpg` | 블로그 원본 (묵사마) | https://blog.naver.com/archiry/224381652716 | IMG_1321.JPG | https://mblogthumb-phinf.pstatic.net/MjAyNjA4MThfMTky/MDAxNzg2OTg0MTQ0MTQw.jyQSai1iE2GplN_LdJmUYdentM_h0FFf9e5Q2qs_Bxwg.re9Gzcu9mdQFh38npkPmaM_SxlMCrGK06nObEFYDAKAg.JPEG/IMG_1321.JPG | 966x644 (69 KB) |
+| `hour-morning-window.jpg` | 블로그 원본 (묵사마) | https://blog.naver.com/archiry/222587615727 | nomore_044.jpg | https://postfiles.pstatic.net/MjAyMTA5MTFfMTIg/MDAxNjMxMzYwODU4ODUw.4WX6_O0ThzPJBQ_A7X9HzCnO9pB68UyzCR8m_xP20VQg.OPmdi8H6K3zbrc0q6DY0YSX2B-xCT7TjjeP3DtDR5Qsg.JPEG.archiry/nomore_044.jpg | 826x644 (45 KB) — 원본 966x644에서 좌측 140px(벽면 액자) 크롭 |
 | `hour-day.jpg` | 블로그 원본 (묵사마) | https://blog.naver.com/archiry/222587615727 | nomore_003.jpg | https://postfiles.pstatic.net/MjAyMTA5MTFfODYg/MDAxNjMxMzYwODQ4NDQ3.AKnFroFffPUEG8Fy0oUJlLeuHWo4-xnZs8uEMt8cyZQg.ZhVPXJe-vWF7Z6bT2abyLOv8meK1DiB0oKjNmd_oD7Qg.JPEG.archiry/nomore_003.jpg | 966x1448 (305 KB) |
 | `hour-sunset.jpg` | 스테이폴리오 공식 (갤러리) | https://www.stayfolio.com/findstay/nomore | p81617_nomore_071.jpg.jpg | https://images.stayfolio.com/system/pictures/images/000/081/617/original/4d09c8e03ce205a3ddb0ef249a7bd845c6432181.jpg | 1200x800 (141 KB) |
 | `hour-night.jpg` | 블로그 원본 (묵사마) | https://blog.naver.com/archiry/224381652716 | IMG_1403.JPG | https://mblogthumb-phinf.pstatic.net/MjAyNjA4MThfMTk2/MDAxNzg2OTg0MTAzNjkx.2wuJ7BUY9nFrclwDyf3GHjjz943PGOJVuJn9OLdyXFEg.1qY4yMPo8B_nSUH5BBQQiZnI61a9r-c2-yjUdsBJgu0g.JPEG/IMG_1403.JPG | 966x644 (34 KB) |
@@ -28,7 +28,7 @@
 | `wander-06-bedroom.jpg` | 스테이폴리오 공식 (객실) | https://www.stayfolio.com/findstay/nomore | r1244_81586_11.jpg.jpg | https://images.stayfolio.com/system/pictures/images/000/081/586/original/9fbed5f69ff7a0baf4b99dcb60d26326ef6a2d08.jpg | 1200x800 (106 KB) |
 | `wander-07-stairs.jpg` | 스테이폴리오 공식 (객실) | https://www.stayfolio.com/findstay/nomore | r1244_81589_14.jpg.jpg | https://images.stayfolio.com/system/pictures/images/000/081/589/original/d75d13784171c463e70b5a34f17c74a0bc869241.jpg | 1200x1800 (220 KB) |
 | `wander-08-kitchen.jpg` | 스테이폴리오 공식 (객실) | https://www.stayfolio.com/findstay/nomore | r1244_81606_5.jpg.jpg | https://images.stayfolio.com/system/pictures/images/000/081/606/original/ef30ff2fa0bc428c017aa1cdfdf4fa5c0e9a2804.jpg | 1200x1800 (199 KB) |
-| `wander-09-bath.jpg` | 스테이폴리오 공식 (객실) | https://www.stayfolio.com/findstay/nomore | r1244_81584_9.jpg.jpg | https://images.stayfolio.com/system/pictures/images/000/081/584/original/fbb04d333adbdd93d546de34358d039fe55313c6.jpg | 1200x1800 (205 KB) |
+| `wander-09-vanity.jpg` | 스테이폴리오 공식 (객실) | https://www.stayfolio.com/findstay/nomore | r1244_81613_8.jpg.jpg | https://images.stayfolio.com/system/pictures/images/000/081/613/original/d3f8b95386ebb3813000314e7d9c79fa3ee1e272.jpg | 1200x1800 (218 KB) |
 | `plan-nomore.png` | 스테이폴리오 공식 (객실) | https://www.stayfolio.com/findstay/nomore | r1243_86944_nomore_web.png.png | https://images.stayfolio.com/system/pictures/images/000/086/944/original/78f0c791a148fd4bc85a432525ba40873f7812c5.png | 1200x800 (25 KB) |
 | `plan-nomore-wander.png` | 스테이폴리오 공식 (객실) | https://www.stayfolio.com/findstay/nomore | r1244_86946_nomorewander_web.png.png | https://images.stayfolio.com/system/pictures/images/000/086/946/original/961c801dc230d44eb370f1c54f9c1db44ad2559a.png | 1200x799 (70 KB) |
 
@@ -38,3 +38,8 @@
   - **[숙박권 이벤트] nomore 노모어 연희 5주년 기념** (2026-08-18) `https://blog.naver.com/archiry/224381652716` — 5주년 문구와 최신 공간 사진 4장(히어로·아침·밤 등에 사용).
   - 그 밖의 `레드브릭하우스 무브먼트` 연재 글(2021-09-01, 2021-12-12, 2022-01-14)은 노모어가 아닌 두 번째 모델 `재야` 및 개념 글이라 사진을 쓰지 않았습니다.
 - `노모어피자` 등 동명 브랜드, 타 숙소 사진은 일절 섞지 않았습니다.
+
+## 2026-12-28 rev3 — 인물 사진 2장 교체
+- `hour-morning.jpg`(IMG_1321, 창가 두 사람) → `hour-morning-window.jpg`(nomore_044, 1층 nomore 창가 원형 식탁·커피 잔·아침 빛, 사람 없음). 좌측 벽 액자(인물 스케치)가 4:3 모바일 크롭에 들어오지 않도록 원본에서 x=140~966 구간만 크롭.
+- `wander-09-bath.jpg`(r1244_81584_9, 세면대 앞 사람) → `wander-09-vanity.jpg`(r1244_81613_8, 같은 nomore wander 세면대·둥근 거울·화분, 사람과 거울 반사 없음).
+- 기존 두 파일은 `src/images/`에서 삭제(더 이상 배포본에 포함되지 않음).

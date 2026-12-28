@@ -72,7 +72,11 @@ CJK_RANGES = [(0x3000, 0x30FF), (0x31F0, 0x31FF), (0x3400, 0x4DBF),
               (0x4E00, 0x9FFF), (0xFF00, 0xFFEF)]
 
 EXTRA_PUNCT = "₩–—·©“”’…↗"
-STALE_FILES = ("Hahmlet-latin.woff2", "Hahmlet-korean.woff2", "NotoSerifJP-subset.woff2")
+STALE_FILES = ("Hahmlet-latin.woff2", "Hahmlet-korean.woff2", "NotoSerifJP-subset.woff2",
+               # rev3: these four subsets gained new glyphs; renamed to -v2 so the
+               # 1-year immutable /fonts/* cache serves the new files to returning visitors.
+               "NotoSerifKR-Regular-korean.woff2", "NotoSerifJP-Regular.woff2",
+               "Pretendard-Regular-korean.woff2", "Pretendard-Medium-korean.woff2")
 
 
 def in_ranges(cp: int, ranges) -> bool:
@@ -175,7 +179,7 @@ only the glyph ranges it uses.
 | `BodoniModa-latin.woff2` | Bodoni Moda (variable wght 400–900, optical size pinned to opsz 11) | Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni) | local `BodoniModa-VF.ttf` |
 | `NotoSerifKR-Regular-*.woff2` | Noto Serif CJK KR Regular (served as **Noto Serif KR**, 400) | © 2017-2024 Adobe (http://www.adobe.com/) | local `NotoSerifCJKkr-Regular.ttf` |
 | `NotoSerifKR-Medium-*.woff2` | Noto Serif KR Medium (500) | © 2017-2024 Adobe (http://www.adobe.com/); Copyright 2012 Google Inc. | Google Fonts static Medium (`NotoSerifKR-Medium.ttf`) |
-| `NotoSerifJP-Regular.woff2` | Noto Serif CJK KR (Japanese kana/kanji fallback subset, served as `Noto Serif JP`) | © 2017-2024 Adobe (http://www.adobe.com/) | local `NotoSerifCJKkr-Regular.ttf` |
+| `NotoSerifJP-Regular-v2.woff2` | Noto Serif CJK KR (Japanese kana/kanji fallback subset, served as `Noto Serif JP`) | © 2017-2024 Adobe (http://www.adobe.com/) | local `NotoSerifCJKkr-Regular.ttf` |
 | `Pretendard-Regular-*.woff2`, `Pretendard-Medium-*.woff2` | Pretendard Regular / Medium | Copyright © 2023 Kil Hyung-jin (https://github.com/orioncactus/pretendard) | local `Pretendard-*.otf` |
 
 Subsetting was done with `fonttools` / `pyftsubset` (see `tools/build_fonts.py`); no outlines were otherwise modified.
@@ -226,15 +230,15 @@ def main() -> None:
         total += run_subset(bodoni_src, latin, "BodoniModa-latin.woff2", layout_features="*")
 
     total += run_subset(SOURCES["noto_regular"], latin, "NotoSerifKR-Regular-latin.woff2", layout_features="kern,liga")
-    total += run_subset(SOURCES["noto_regular"], korean, "NotoSerifKR-Regular-korean.woff2", layout_features="")
+    total += run_subset(SOURCES["noto_regular"], korean, "NotoSerifKR-Regular-korean-v2.woff2", layout_features="")
     total += run_subset(medium_src, latin, "NotoSerifKR-Medium-latin.woff2", layout_features="kern,liga")
     total += run_subset(medium_src, medium_korean, "NotoSerifKR-Medium-korean.woff2", layout_features="")
-    total += run_subset(SOURCES["noto_cjk"], cjk, "NotoSerifJP-Regular.woff2", layout_features="")
+    total += run_subset(SOURCES["noto_cjk"], cjk, "NotoSerifJP-Regular-v2.woff2", layout_features="")
 
     total += run_subset(SOURCES["pretendard_regular"], sans400_latin, "Pretendard-Regular-latin.woff2", layout_features="kern,liga")
-    total += run_subset(SOURCES["pretendard_regular"], sans400_korean, "Pretendard-Regular-korean.woff2", layout_features="")
+    total += run_subset(SOURCES["pretendard_regular"], sans400_korean, "Pretendard-Regular-korean-v2.woff2", layout_features="")
     total += run_subset(SOURCES["pretendard_medium"], sans500_latin, "Pretendard-Medium-latin.woff2", layout_features="kern,liga")
-    total += run_subset(SOURCES["pretendard_medium"], sans500_korean, "Pretendard-Medium-korean.woff2", layout_features="")
+    total += run_subset(SOURCES["pretendard_medium"], sans500_korean, "Pretendard-Medium-korean-v2.woff2", layout_features="")
 
     ofl = Path("/usr/share/common-licenses/OFL-1.1")
     if ofl.exists():

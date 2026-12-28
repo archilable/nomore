@@ -160,6 +160,16 @@ python3 work/nomore-site/scripts/qa.py
 - [ ] 이메일/전화 링크 최종 확인: `nomore.wander@gmail.com`, `tel:+821029360677` (원 브리프에는 점 없는 `nomorewander@gmail.com`, `tel:010-2936-0677`로 적혀 있었으나 스테이폴리오 공식 데이터·기존 시안 기준으로 검증된 주소·국제 표기를 사용했습니다.)
 - [ ] (선택) `_headers`에 CSP 추가 여부 검토 — 현재는 인라인 부트 스크립트 2개(`js` 클래스, 모바일 아코디언 초기 접기)가 있어 CSP는 hash/nonce 없이 넣지 않았습니다.
 
+## rev3 변경 (2026-12-28)
+
+대표님 요청 3건을 ko/en/ja 3개 언어에 동일 반영했습니다.
+
+1. **디자인 크레딧** — STORY 본문(`p2` 끝)에 "스테이폴리오 시절 이상묵과 장용해가 함께 디자인했습니다." 문장 추가, 푸터 맨 아래(`footer.design`)에 `디자인 | 이상묵, 장용해(스테이폴리오 시절)`. `curated with ARCHILABLE`은 그대로 유지.
+2. **요금** — 스테이폴리오 한국어 요금 기준(2026-12-28 확인: nomore 220,000원~ / nomore wander 270,000원~)에 맞춰 객실 스펙·`priceRange`·`llms.txt` 갱신. 할인가(프로모션)는 적지 않았습니다.
+3. **사진 2장 교체** — `hour-morning.jpg` → `hour-morning-window.jpg` (nomore_044, 사람 없음), `wander-09-bath.jpg` → `wander-09-vanity.jpg` (r1244_81613_8, 사람·거울 반사 없음). 기존 파일은 삭제.
+
+> **폰트 파일명 변경(`-v2`)**: 이번 문구로 새 글리프가 들어간 서브셋 4종(`NotoSerifKR-Regular-korean-v2`, `NotoSerifJP-Regular-v2`, `Pretendard-Regular-korean-v2`, `Pretendard-Medium-korean-v2`)은 `/fonts/*` 1년 immutable 캐시 때문에 파일명을 바꿔 재생성했습니다. `tools/build_fonts.py`와 `scripts/qa.py`의 기대 목록도 함께 갱신되어 있습니다. `scripts/qa_rev3.py`는 rev3 3건 전용 검증 스크립트(스크린샷 `preview-rev3/`)입니다.
+
 ## 참고
 
 - 라이선스: 폰트는 모두 SIL OFL 1.1 (`dist/fonts/OFL.txt`, `dist/fonts/NOTICES.md`). 사진 출처·권리는 `IMAGE-SOURCES.md` 참고(스테이폴리오 공식 이미지 및 묵사마 블로그 원본).
