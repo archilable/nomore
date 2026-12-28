@@ -636,6 +636,7 @@ class Site:
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="naver-site-verification" content="7c4d9ff3ce313d9b1c90fcc582481a7c0b4fe7de">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#E6E7E4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#191A19" media="(prefers-color-scheme: dark)">
