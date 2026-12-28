@@ -842,7 +842,7 @@ class Site:
         line.append(f"- STAYFOLIO EN: {sf['en']}")
         line.append(f"- STAYFOLIO JP: {sf['ja']}")
         line.append(f"- Instagram: {d['links']['instagram']}")
-        line.append(f"- Archive blog (Mok-sama): {d['links']['blog']}")
+        line.append(f"- Archive (DESIGNTRIP): {d['links']['blog']}")
         line.append(f"- Sitemap: {self.domain}/sitemap.xml")
         line.append("")
         return "\n".join(line)
