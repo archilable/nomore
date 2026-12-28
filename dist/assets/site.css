@@ -5,7 +5,7 @@
    ========================================================================== */
 @font-face{
   font-family:'Bodoni Moda';font-style:normal;font-weight:400 900;font-display:swap;
-  src:url('/fonts/BodoniModa-latin.woff2') format('woff2');
+  src:url('/fonts/BodoniModa-latin-v3.woff2') format('woff2');
   unicode-range:U+0000-024F,U+1E00-1EFF,U+2000-206F,U+20A0-20CF,U+2190-21FF,U+2200-22FF,U+25A0-25FF,U+FEFF,U+FFFD;
 }
 /* Korean serif — Noto Serif KR (Regular 400 + Medium 500) */
@@ -16,7 +16,7 @@
 }
 @font-face{
   font-family:'Noto Serif KR';font-style:normal;font-weight:400;font-display:swap;
-  src:url('/fonts/NotoSerifKR-Regular-korean-v2.woff2') format('woff2');
+  src:url('/fonts/NotoSerifKR-Regular-korean-v3.woff2') format('woff2');
   unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7A3;
 }
 @font-face{
@@ -26,7 +26,7 @@
 }
 @font-face{
   font-family:'Noto Serif KR';font-style:normal;font-weight:500;font-display:swap;
-  src:url('/fonts/NotoSerifKR-Medium-korean.woff2') format('woff2');
+  src:url('/fonts/NotoSerifKR-Medium-korean-v3.woff2') format('woff2');
   unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7A3;
 }
 @font-face{
@@ -46,12 +46,12 @@
 }
 @font-face{
   font-family:'Pretendard';font-style:normal;font-weight:500;font-display:swap;
-  src:url('/fonts/Pretendard-Medium-korean-v2.woff2') format('woff2');
+  src:url('/fonts/Pretendard-Medium-korean-v3.woff2') format('woff2');
   unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7A3;
 }
 @font-face{
   font-family:'Noto Serif JP';font-style:normal;font-weight:400 600;font-display:swap;
-  src:url('/fonts/NotoSerifJP-Regular-v2.woff2') format('woff2');
+  src:url('/fonts/NotoSerifJP-Regular-v3.woff2') format('woff2');
   unicode-range:U+3000-30FF,U+31F0-31FF,U+3400-4DBF,U+4E00-9FFF,U+FF00-FFEF;
 }
 
@@ -131,6 +131,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cu
 
 .skip-link{position:fixed;left:16px;top:-100px;z-index:120;background:var(--ink);color:var(--ground);padding:12px 18px;font-family:var(--sans);font-size:12px;text-decoration:none}
 .skip-link:focus{top:12px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
 .wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:var(--pad)}
 .micro{font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;line-height:1.5;color:var(--muted);margin:0}
@@ -155,11 +156,19 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cu
   max-width:var(--max);margin:0 auto;padding:0 var(--pad);height:100%;
   display:flex;align-items:center;justify-content:space-between;gap:18px;
 }
-.wordmark{
-  font-family:var(--display);font-weight:500;font-size:27px;line-height:1;letter-spacing:.005em;
-  text-decoration:none;transform:translateY(-1px);flex:none;
+.wordmark{display:block;width:92px;flex:none;text-decoration:none;color:inherit}
+@media (min-width:1024px){.wordmark{width:110px}}
+/* Official stencil wordmark (Stayfolio top_center PNG, 368x44) as an alpha mask,
+   so it takes currentColor: white over the hero, ink in the solid header and footer,
+   and follows light/dark mode without extra files. */
+.logo-mark{
+  display:block;width:100%;aspect-ratio:368 / 44;background-color:currentColor;
+  -webkit-mask-image:url('/images/nomore-wordmark.png');mask-image:url('/images/nomore-wordmark.png');
+  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+  -webkit-mask-position:left center;mask-position:left center;
+  -webkit-mask-size:contain;mask-size:contain;
+  -webkit-mask-mode:alpha;mask-mode:alpha;
 }
-@media (min-width:1024px){.wordmark{font-size:32px}}
 .primary-nav{display:none}
 @media (min-width:1024px){
   .primary-nav{display:flex;align-items:center;gap:clamp(20px,2.5vw,40px)}
@@ -248,12 +257,11 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cu
   margin:0 0 18px;opacity:.92;
 }
 .hero-wordmark{
-  font-family:var(--display);font-weight:500;font-size:clamp(88px,24.5vw,118px);line-height:.82;
-  letter-spacing:-.015em;margin:0 0 22px;color:var(--on-dark);
-  text-shadow:0 2px 34px rgba(0,0,0,.22);
+  width:clamp(170px,46vw,220px);margin:0 0 20px;color:var(--on-dark);
 }
+.hero-wordmark .logo-mark{filter:drop-shadow(0 2px 18px rgba(0,0,0,.28))}
 @media (min-width:1024px){
-  .hero-wordmark{font-size:clamp(132px,13.5vw,214px);margin-bottom:28px}
+  .hero-wordmark{width:clamp(260px,23vw,340px);margin-bottom:26px}
 }
 .hero-meta{
   display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 26px;
@@ -531,7 +539,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cu
 @media (max-width:1023px){.site-footer{padding-bottom:calc(102px + env(safe-area-inset-bottom))}}
 .footer-top{display:grid;gap:32px;padding-bottom:clamp(30px,4vw,46px)}
 @media (min-width:1024px){.footer-top{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:end;gap:48px}}
-.footer-wordmark{font-family:var(--display);font-weight:500;font-size:clamp(64px,9vw,124px);line-height:.82;letter-spacing:-.015em;margin:0 0 14px}
+.footer-wordmark{width:clamp(140px,38vw,175px);margin:0 0 12px}
+@media (min-width:1024px){.footer-wordmark{width:clamp(200px,16vw,240px);margin-bottom:14px}}
 .footer-slogan{font-family:var(--display);font-size:16px;margin:0;letter-spacing:.025em}
 .footer-cols{display:grid;grid-template-columns:1fr 1fr;gap:24px 30px}
 @media (min-width:1024px){.footer-cols{justify-self:end;width:min(380px,100%)}}

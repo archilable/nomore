@@ -41,8 +41,8 @@ EXPECT = {
         "rate1": "270,000원~",
     },
     "en": {
-        "story": "The space was co-designed by Lee Sangmuk and Jang Yonghae during their time at Stayfolio.",
-        "design": "Design | Lee Sangmuk, Jang Yonghae (Stayfolio era)",
+        "story": "The space was co-designed by Lee Sangmuk and Jang Yonghae during their time at STAYFOLIO.",
+        "design": "Design | Lee Sangmuk, Jang Yonghae (STAYFOLIO era)",
         "rate0": "from KRW 220,000",
         "rate1": "from KRW 270,000",
     },

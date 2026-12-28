@@ -134,7 +134,7 @@ class Site:
         )
         return f"""<header class="site-header" id="site-header">
   <div class="header-inner">
-    <a class="wordmark" href="#top" aria-label="nomore">nomore</a>
+    <a class="wordmark" href="#top"><span class="logo-mark" aria-hidden="true"></span><span class="sr-only">nomore</span></a>
 
     <nav class="primary-nav" id="primary-nav" aria-label="Sections">{primary}</nav>
 
@@ -158,7 +158,7 @@ class Site:
         )
         return f"""<div class="mobile-menu" id="mobile-menu" hidden>
   <div class="mm-head">
-    <a class="wordmark" href="#top" data-menu-link>nomore</a>
+    <a class="wordmark" href="#top" data-menu-link><span class="logo-mark" aria-hidden="true"></span><span class="sr-only">nomore</span></a>
     <button class="mm-close" id="mm-close" type="button" aria-label="{esc(ui["menuClose"])}">
       {CLOSE_SVG}
     </button>
@@ -182,7 +182,7 @@ class Site:
     <div class="hero-inner">
       <div class="hero-copy">
         <p class="hero-eyebrow">{esc(t["eyebrow"])}</p>
-        <h1 class="hero-wordmark">nomore</h1>
+        <h1 class="hero-wordmark"><span class="logo-mark" aria-hidden="true"></span><span class="sr-only">nomore</span></h1>
         <div class="hero-meta">
           <p class="hero-slogan">{esc(self.T(lang, "story", "quoteSlogan"))}</p>
           <p class="hero-loc">{esc(t["location"])}</p>
@@ -486,7 +486,7 @@ class Site:
   <div class="wrap">
     <div class="footer-top">
       <div class="footer-brand">
-        <p class="footer-wordmark">nomore</p>
+        <p class="footer-wordmark"><span class="logo-mark" aria-hidden="true"></span><span class="sr-only">nomore</span></p>
         <p class="footer-slogan">{esc(t["tagline"])}</p>
       </div>
       <div class="footer-cols">
@@ -651,7 +651,7 @@ class Site:
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" as="image" href="{esc(src_url(self.data["hero"]["image"]))}" fetchpriority="high">
-<link rel="preload" as="font" type="font/woff2" href="/fonts/BodoniModa-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/BodoniModa-latin-v3.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/fonts/{esc(preload_serif)}" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v={esc(css_version)}">
 <script>document.documentElement.classList.add('js');</script>
@@ -712,7 +712,7 @@ class Site:
 
 <header class="site-header is-solid">
   <div class="header-inner">
-    <a class="wordmark" href="/" aria-label="nomore">nomore</a>
+    <a class="wordmark" href="/"><span class="logo-mark" aria-hidden="true"></span><span class="sr-only">nomore</span></a>
     <div class="header-actions">
       <div class="lang-switch" role="group" aria-label="Language">{self.lang_switch("ko", with_current=False)}</div>
     </div>
@@ -801,10 +801,10 @@ class Site:
         line.append("## Key facts\n")
         line.append("- Name: nomore (Korean: 노모어)")
         line.append("- Slogan: nothing is more")
-        line.append("- Design: Lee Sangmuk and Jang Yonghae (co-designed during their time at Stayfolio)")
+        line.append("- Design: Lee Sangmuk and Jang Yonghae (co-designed during their time at STAYFOLIO)")
         line.append(
             "- Location: Yeonhui-dong, Seodaemun-gu, Seoul, South Korea. The detailed street "
-            "address is shared through Stayfolio after a reservation is confirmed; no street "
+            "address is shared through STAYFOLIO after a reservation is confirmed; no street "
             "address or coordinates are published on this site."
         )
         line.append("- Rooms: 2 rooms, each for 2 guests (standard 2 / maximum 2)")
@@ -819,11 +819,11 @@ class Site:
         )
         line.append(
             f"- Rates: {self.site['priceRange']} per night depending on day and season; "
-            "check the Stayfolio booking page for exact availability and rates."
+            "check the STAYFOLIO booking page for exact availability and rates."
         )
         line.append("- Check-in 16:00 / Check-out 11:00 (early check-in and late check-out are not available)")
         line.append(
-            f"- Rating: {d['rating']['score']} / 5.0 from {d['rating']['count']} guest reviews on Stayfolio"
+            f"- Rating: {d['rating']['score']} / 5.0 from {d['rating']['count']} guest reviews on STAYFOLIO"
         )
         line.append("- Policies: no children under 12 (no-kids zone), no pets, no smoking indoors, "
                      "no visitors beyond the reservation, no strong-smelling cooking; from 3 days before check-in, "
@@ -831,16 +831,16 @@ class Site:
         line.append(f"- Telephone: {d['links']['phone']} ({self.site['telephone']})")
         line.append(f"- Email: {d['links']['email']}")
         line.append(f"- Instagram: {d['links']['instagramHandle']} ({d['links']['instagram']})")
-        line.append("- Booking: Stayfolio only (no on-site payment or booking engine)\n")
+        line.append("- Booking: STAYFOLIO only (no on-site payment or booking engine)\n")
         line.append("## Pages\n")
         line.append(f"- [nomore — 한국어 (default)]({self.canonical('ko')})")
         line.append(f"- [nomore — English]({self.canonical('en')})")
         line.append(f"- [nomore — 日本語]({self.canonical('ja')})")
         line.append("")
         line.append("## Booking & links\n")
-        line.append(f"- Stayfolio KR: {sf['ko']}")
-        line.append(f"- Stayfolio EN: {sf['en']}")
-        line.append(f"- Stayfolio JP: {sf['ja']}")
+        line.append(f"- STAYFOLIO KR: {sf['ko']}")
+        line.append(f"- STAYFOLIO EN: {sf['en']}")
+        line.append(f"- STAYFOLIO JP: {sf['ja']}")
         line.append(f"- Instagram: {d['links']['instagram']}")
         line.append(f"- Archive blog (Mok-sama): {d['links']['blog']}")
         line.append(f"- Sitemap: {self.domain}/sitemap.xml")
@@ -874,16 +874,16 @@ def version_of(text: str) -> str:
 
 
 REQUIRED_FONTS = (
-    "BodoniModa-latin.woff2",
+    "BodoniModa-latin-v3.woff2",
     "NotoSerifKR-Regular-latin.woff2",
-    "NotoSerifKR-Regular-korean-v2.woff2",
+    "NotoSerifKR-Regular-korean-v3.woff2",
     "NotoSerifKR-Medium-latin.woff2",
-    "NotoSerifKR-Medium-korean.woff2",
-    "NotoSerifJP-Regular-v2.woff2",
+    "NotoSerifKR-Medium-korean-v3.woff2",
+    "NotoSerifJP-Regular-v3.woff2",
     "Pretendard-Regular-latin.woff2",
     "Pretendard-Regular-korean-v2.woff2",
     "Pretendard-Medium-latin.woff2",
-    "Pretendard-Medium-korean-v2.woff2",
+    "Pretendard-Medium-korean-v3.woff2",
 )
 
 

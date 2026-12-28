@@ -31,6 +31,7 @@
 | `wander-09-vanity.jpg` | 스테이폴리오 공식 (객실) | https://www.stayfolio.com/findstay/nomore | r1244_81613_8.jpg.jpg | https://images.stayfolio.com/system/pictures/images/000/081/613/original/d3f8b95386ebb3813000314e7d9c79fa3ee1e272.jpg | 1200x1800 (218 KB) |
 | `plan-nomore.png` | 스테이폴리오 공식 (객실) | https://www.stayfolio.com/findstay/nomore | r1243_86944_nomore_web.png.png | https://images.stayfolio.com/system/pictures/images/000/086/944/original/78f0c791a148fd4bc85a432525ba40873f7812c5.png | 1200x800 (25 KB) |
 | `plan-nomore-wander.png` | 스테이폴리오 공식 (객실) | https://www.stayfolio.com/findstay/nomore | r1244_86946_nomorewander_web.png.png | https://images.stayfolio.com/system/pictures/images/000/086/946/original/961c801dc230d44eb370f1c54f9c1db44ad2559a.png | 1200x799 (70 KB) |
+| `nomore-wordmark.png` | 스테이폴리오 공식 로고 (JSON `top_center`) | https://www.stayfolio.com/findstay/nomore | original/54cdf49ea04564c59325857715ffab0870ea2b85.png | https://images.stayfolio.com/system/pictures/images/000/078/390/original/54cdf49ea04564c59325857715ffab0870ea2b85.png?1624352428 | 368x44 (2 KB) — 394x170 RGBA 원본에서 투명 여백 제거(bbox 15,62–383,106), 순수 검정 RGB(0,0,0) 알파 마스크 |
 
 ## 블로그 확인 결과
 - `blog.naver.com/archiry` RSS(최근 50개)와 네이버 블로그 검색으로 확인한 노모어 관련 글:
@@ -43,3 +44,7 @@
 - `hour-morning.jpg`(IMG_1321, 창가 두 사람) → `hour-morning-window.jpg`(nomore_044, 1층 nomore 창가 원형 식탁·커피 잔·아침 빛, 사람 없음). 좌측 벽 액자(인물 스케치)가 4:3 모바일 크롭에 들어오지 않도록 원본에서 x=140~966 구간만 크롭.
 - `wander-09-bath.jpg`(r1244_81584_9, 세면대 앞 사람) → `wander-09-vanity.jpg`(r1244_81613_8, 같은 nomore wander 세면대·둥근 거울·화분, 사람과 거울 반사 없음).
 - 기존 두 파일은 `src/images/`에서 삭제(더 이상 배포본에 포함되지 않음).
+
+## 2026-12-29 rev4 — 공식 스텐실 로고 교체
+- `nomore-wordmark.png`(368×44, 비율 8.36:1, 순수 검정 알파 마스크)를 `src/images/`에 추가. 스테이폴리오 공식 JSON `top_center` 원본(`https://images.stayfolio.com/system/pictures/images/000/078/390/original/54cdf49ea04564c59325857715ffab0870ea2b85.png?1624352428`, 394×170 RGBA)에서 투명 여백(bbox `15,62,383,106`)을 잘라냈고, `@nomore_wander` 인스타 프로필 로고와 동일한 스텐실 워드마크.
+- 사이트에서는 `<img>`가 아니라 CSS `mask-image`(알파 마스크 + `background-color: currentColor`)로 쓴다 — 헤더/히어로/푸터가 각 컨텍스트의 `color`를 그대로 상속하므로 라이트/다크 모드와 헤더 투명/솔리드 전환이 자동으로 맞춰진다. 헤더·모바일메뉴·히어로·푸터(`build.py` ko/en/ja + 404.html)의 `nomore` 텍스트는 `<span class="logo-mark" aria-hidden="true"></span><span class="sr-only">nomore</span>`로 교체해 접근성·검색엔진 텍스트는 유지.

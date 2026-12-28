@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:45:23",
+  "generated_at": "2026-12-29T00:49:44",
   "domain": "https://nomore.archilable.com",
   "routes": {
     "ko": "/",
@@ -9,7 +9,7 @@
   "source_grep": {
     "ko": {
       "path": "dist/index.html",
-      "bytes": 43117,
+      "bytes": 45212,
       "checked_strings": [
         "오래된 붉은 벽돌집을,",
         "2층의 nomore wander는 두 분이 머무는 복층 객실입니다",
@@ -25,7 +25,7 @@
     },
     "en": {
       "path": "dist/en/index.html",
-      "bytes": 42017,
+      "bytes": 44098,
       "checked_strings": [
         "An old red-brick house,",
         "The second-floor duplex nomore wande",
@@ -41,7 +41,7 @@
     },
     "ja": {
       "path": "dist/ja/index.html",
-      "bytes": 45155,
+      "bytes": 47295,
       "checked_strings": [
         "古い赤レンガの家を、",
         "2階のnomore wanderは、お二人でお泊まりいただくメゾネットタ",
@@ -78,7 +78,7 @@
       "# nomore": true,
       "nothing is more": true,
       "Check-in 16:00": true,
-      "Stayfolio": true,
+      "STAYFOLIO": true,
       "/en/": true,
       "/ja/": true
     },
@@ -183,14 +183,18 @@
   "html_documents": {
     "anchors": {
       "ko": {
-        "count": 38,
+        "count": 42,
         "bad": [],
         "external": [
           "https://blog.naver.com/archiry",
-          "https://blog.naver.com/archiry/224217344343",
-          "https://blog.naver.com/archiry/224435720189",
-          "https://blog.naver.com/archiry/224449137040",
-          "https://blog.naver.com/archiry/224469355398",
+          "https://www.designtrip.kr/dt-manas",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177088277",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177088480",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177088485",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177088681",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177088695",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177088697",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177126519",
           "https://www.instagram.com/nomore_wander/",
           "https://www.stayfolio.com/en/findstay/nomore",
           "https://www.stayfolio.com/findstay/nomore",
@@ -204,14 +208,18 @@
         ]
       },
       "en": {
-        "count": 38,
+        "count": 42,
         "bad": [],
         "external": [
           "https://blog.naver.com/archiry",
-          "https://blog.naver.com/archiry/224217344343",
-          "https://blog.naver.com/archiry/224435720189",
-          "https://blog.naver.com/archiry/224449137040",
-          "https://blog.naver.com/archiry/224469355398",
+          "https://www.designtrip.kr/dt-manas",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177088277",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177088480",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177088485",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177088681",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177088695",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177088697",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177126519",
           "https://www.instagram.com/nomore_wander/",
           "https://www.stayfolio.com/en/findstay/nomore",
           "https://www.stayfolio.com/findstay/nomore",
@@ -225,14 +233,18 @@
         ]
       },
       "ja": {
-        "count": 38,
+        "count": 42,
         "bad": [],
         "external": [
           "https://blog.naver.com/archiry",
-          "https://blog.naver.com/archiry/224217344343",
-          "https://blog.naver.com/archiry/224435720189",
-          "https://blog.naver.com/archiry/224449137040",
-          "https://blog.naver.com/archiry/224469355398",
+          "https://www.designtrip.kr/dt-manas",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177088277",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177088480",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177088485",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177088681",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177088695",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177088697",
+          "https://www.designtrip.kr/dt-post/?bmode=view&idx=177126519",
           "https://www.instagram.com/nomore_wander/",
           "https://www.stayfolio.com/en/findstay/nomore",
           "https://www.stayfolio.com/findstay/nomore",
@@ -428,7 +440,7 @@
       "scrollWidth": 320,
       "bodyScrollWidth": 320,
       "innerWidth": 320,
-      "heroWordmarkSize": "88px",
+      "heroWordmarkSize": "32px",
       "infoOpen": 1,
       "mobileBar": "flex",
       "primaryNav": "none",
@@ -444,7 +456,7 @@
       "scrollWidth": 768,
       "bodyScrollWidth": 768,
       "innerWidth": 768,
-      "heroWordmarkSize": "118px",
+      "heroWordmarkSize": "32px",
       "infoOpen": 1,
       "mobileBar": "flex",
       "primaryNav": "none",
@@ -460,7 +472,7 @@
       "scrollWidth": 1024,
       "bodyScrollWidth": 1024,
       "innerWidth": 1024,
-      "heroWordmarkSize": "138.24px",
+      "heroWordmarkSize": "32px",
       "infoOpen": 7,
       "mobileBar": "none",
       "primaryNav": "flex",
@@ -476,7 +488,7 @@
       "scrollWidth": 1920,
       "bodyScrollWidth": 1920,
       "innerWidth": 1920,
-      "heroWordmarkSize": "214px",
+      "heroWordmarkSize": "32px",
       "infoOpen": 7,
       "mobileBar": "none",
       "primaryNav": "flex",
@@ -492,7 +504,7 @@
       "scrollWidth": 320,
       "bodyScrollWidth": 320,
       "innerWidth": 320,
-      "heroWordmarkSize": "88px",
+      "heroWordmarkSize": "32px",
       "infoOpen": 1,
       "mobileBar": "flex",
       "primaryNav": "none",
@@ -508,7 +520,7 @@
       "scrollWidth": 768,
       "bodyScrollWidth": 768,
       "innerWidth": 768,
-      "heroWordmarkSize": "118px",
+      "heroWordmarkSize": "32px",
       "infoOpen": 1,
       "mobileBar": "flex",
       "primaryNav": "none",
@@ -524,7 +536,7 @@
       "scrollWidth": 1024,
       "bodyScrollWidth": 1024,
       "innerWidth": 1024,
-      "heroWordmarkSize": "138.24px",
+      "heroWordmarkSize": "32px",
       "infoOpen": 7,
       "mobileBar": "none",
       "primaryNav": "flex",
@@ -540,7 +552,7 @@
       "scrollWidth": 1920,
       "bodyScrollWidth": 1920,
       "innerWidth": 1920,
-      "heroWordmarkSize": "214px",
+      "heroWordmarkSize": "32px",
       "infoOpen": 7,
       "mobileBar": "none",
       "primaryNav": "flex",
@@ -556,7 +568,7 @@
       "scrollWidth": 320,
       "bodyScrollWidth": 320,
       "innerWidth": 320,
-      "heroWordmarkSize": "88px",
+      "heroWordmarkSize": "32px",
       "infoOpen": 1,
       "mobileBar": "flex",
       "primaryNav": "none",
@@ -572,7 +584,7 @@
       "scrollWidth": 768,
       "bodyScrollWidth": 768,
       "innerWidth": 768,
-      "heroWordmarkSize": "118px",
+      "heroWordmarkSize": "32px",
       "infoOpen": 1,
       "mobileBar": "flex",
       "primaryNav": "none",
@@ -588,7 +600,7 @@
       "scrollWidth": 1024,
       "bodyScrollWidth": 1024,
       "innerWidth": 1024,
-      "heroWordmarkSize": "138.24px",
+      "heroWordmarkSize": "32px",
       "infoOpen": 7,
       "mobileBar": "none",
       "primaryNav": "flex",
@@ -604,7 +616,7 @@
       "scrollWidth": 1920,
       "bodyScrollWidth": 1920,
       "innerWidth": 1920,
-      "heroWordmarkSize": "214px",
+      "heroWordmarkSize": "32px",
       "infoOpen": 7,
       "mobileBar": "none",
       "primaryNav": "flex",
@@ -621,14 +633,14 @@
     "ko": {
       "responses": [
         [
-          "BodoniModa-latin.woff2",
+          "BodoniModa-latin-v3.woff2",
           {
             "status": 200,
             "ct": "font/woff2"
           }
         ],
         [
-          "NotoSerifKR-Medium-korean.woff2",
+          "NotoSerifKR-Medium-korean-v3.woff2",
           {
             "status": 200,
             "ct": "font/woff2"
@@ -642,7 +654,7 @@
           }
         ],
         [
-          "NotoSerifKR-Regular-korean-v2.woff2",
+          "NotoSerifKR-Regular-korean-v3.woff2",
           {
             "status": 200,
             "ct": "font/woff2"
@@ -656,7 +668,7 @@
           }
         ],
         [
-          "Pretendard-Medium-korean-v2.woff2",
+          "Pretendard-Medium-korean-v3.woff2",
           {
             "status": 200,
             "ct": "font/woff2"
@@ -686,18 +698,18 @@
       ],
       "all_200": true,
       "loaded_files": [
-        "BodoniModa-latin.woff2",
-        "NotoSerifKR-Medium-korean.woff2",
+        "BodoniModa-latin-v3.woff2",
+        "NotoSerifKR-Medium-korean-v3.woff2",
         "NotoSerifKR-Medium-latin.woff2",
-        "NotoSerifKR-Regular-korean-v2.woff2",
+        "NotoSerifKR-Regular-korean-v3.woff2",
         "NotoSerifKR-Regular-latin.woff2",
-        "Pretendard-Medium-korean-v2.woff2",
+        "Pretendard-Medium-korean-v3.woff2",
         "Pretendard-Medium-latin.woff2",
         "Pretendard-Regular-korean-v2.woff2",
         "Pretendard-Regular-latin.woff2"
       ],
       "bodyFont": "\"Noto Serif KR\", \"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif JP\", serif",
-      "wordmarkFont": "\"Bodoni Moda\", \"Noto Serif KR\", \"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif JP\", serif",
+      "wordmarkFont": "\"Noto Serif KR\", \"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif JP\", serif",
       "checks": {
         "bodoni": true,
         "notoKR400": true,
@@ -761,19 +773,14 @@
       ],
       "resourceFonts": [
         {
-          "name": "BodoniModa-latin.woff2",
-          "transferSize": 24264,
-          "encodedBodySize": 23964
+          "name": "BodoniModa-latin-v3.woff2",
+          "transferSize": 24208,
+          "encodedBodySize": 23908
         },
         {
-          "name": "NotoSerifKR-Regular-korean-v2.woff2",
-          "transferSize": 63484,
-          "encodedBodySize": 63184
-        },
-        {
-          "name": "Pretendard-Medium-latin.woff2",
-          "transferSize": 9664,
-          "encodedBodySize": 9364
+          "name": "NotoSerifKR-Regular-korean-v3.woff2",
+          "transferSize": 64860,
+          "encodedBodySize": 64560
         },
         {
           "name": "Pretendard-Regular-korean-v2.woff2",
@@ -781,14 +788,24 @@
           "encodedBodySize": 14956
         },
         {
-          "name": "Pretendard-Medium-korean-v2.woff2",
-          "transferSize": 10028,
-          "encodedBodySize": 9728
+          "name": "Pretendard-Medium-korean-v3.woff2",
+          "transferSize": 10548,
+          "encodedBodySize": 10248
         },
         {
-          "name": "NotoSerifKR-Medium-korean.woff2",
-          "transferSize": 18624,
-          "encodedBodySize": 18324
+          "name": "Pretendard-Medium-latin.woff2",
+          "transferSize": 9664,
+          "encodedBodySize": 9364
+        },
+        {
+          "name": "NotoSerifKR-Medium-latin.woff2",
+          "transferSize": 11420,
+          "encodedBodySize": 11120
+        },
+        {
+          "name": "NotoSerifKR-Medium-korean-v3.woff2",
+          "transferSize": 19436,
+          "encodedBodySize": 19136
         },
         {
           "name": "Pretendard-Regular-latin.woff2",
@@ -799,24 +816,19 @@
           "name": "NotoSerifKR-Regular-latin.woff2",
           "transferSize": 12004,
           "encodedBodySize": 11704
-        },
-        {
-          "name": "NotoSerifKR-Medium-latin.woff2",
-          "transferSize": 11420,
-          "encodedBodySize": 11120
         }
       ],
       "wordmarkRendered": {
-        "w": 678,
-        "h": 159,
-        "fontSize": "194.4px"
+        "w": 331,
+        "h": 40,
+        "fontSize": "32px"
       },
       "errors": []
     },
     "en": {
       "responses": [
         [
-          "BodoniModa-latin.woff2",
+          "BodoniModa-latin-v3.woff2",
           {
             "status": 200,
             "ct": "font/woff2"
@@ -853,14 +865,14 @@
       ],
       "all_200": true,
       "loaded_files": [
-        "BodoniModa-latin.woff2",
+        "BodoniModa-latin-v3.woff2",
         "NotoSerifKR-Medium-latin.woff2",
         "NotoSerifKR-Regular-latin.woff2",
         "Pretendard-Medium-latin.woff2",
         "Pretendard-Regular-latin.woff2"
       ],
       "bodyFont": "\"Noto Serif KR\", \"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif JP\", serif",
-      "wordmarkFont": "\"Bodoni Moda\", \"Noto Serif KR\", \"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif JP\", serif",
+      "wordmarkFont": "\"Noto Serif KR\", \"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif JP\", serif",
       "checks": {
         "bodoni": true,
         "notoKR400": true,
@@ -924,14 +936,14 @@
       ],
       "resourceFonts": [
         {
+          "name": "BodoniModa-latin-v3.woff2",
+          "transferSize": 24208,
+          "encodedBodySize": 23908
+        },
+        {
           "name": "NotoSerifKR-Regular-latin.woff2",
           "transferSize": 12004,
           "encodedBodySize": 11704
-        },
-        {
-          "name": "BodoniModa-latin.woff2",
-          "transferSize": 24264,
-          "encodedBodySize": 23964
         },
         {
           "name": "Pretendard-Regular-latin.woff2",
@@ -950,23 +962,23 @@
         }
       ],
       "wordmarkRendered": {
-        "w": 678,
-        "h": 159,
-        "fontSize": "194.4px"
+        "w": 331,
+        "h": 40,
+        "fontSize": "32px"
       },
       "errors": []
     },
     "ja": {
       "responses": [
         [
-          "BodoniModa-latin.woff2",
+          "BodoniModa-latin-v3.woff2",
           {
             "status": 200,
             "ct": "font/woff2"
           }
         ],
         [
-          "NotoSerifJP-Regular-v2.woff2",
+          "NotoSerifJP-Regular-v3.woff2",
           {
             "status": 200,
             "ct": "font/woff2"
@@ -1003,15 +1015,15 @@
       ],
       "all_200": true,
       "loaded_files": [
-        "BodoniModa-latin.woff2",
-        "NotoSerifJP-Regular-v2.woff2",
+        "BodoniModa-latin-v3.woff2",
+        "NotoSerifJP-Regular-v3.woff2",
         "NotoSerifKR-Medium-latin.woff2",
         "NotoSerifKR-Regular-latin.woff2",
         "Pretendard-Medium-latin.woff2",
         "Pretendard-Regular-latin.woff2"
       ],
       "bodyFont": "\"Noto Serif KR\", \"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif JP\", serif",
-      "wordmarkFont": "\"Bodoni Moda\", \"Noto Serif KR\", \"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif JP\", serif",
+      "wordmarkFont": "\"Noto Serif KR\", \"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif JP\", serif",
       "checks": {
         "bodoni": true,
         "notoKR400": true,
@@ -1075,14 +1087,14 @@
       ],
       "resourceFonts": [
         {
-          "name": "BodoniModa-latin.woff2",
-          "transferSize": 24264,
-          "encodedBodySize": 23964
+          "name": "NotoSerifJP-Regular-v3.woff2",
+          "transferSize": 91520,
+          "encodedBodySize": 91220
         },
         {
-          "name": "NotoSerifJP-Regular-v2.woff2",
-          "transferSize": 90796,
-          "encodedBodySize": 90496
+          "name": "BodoniModa-latin-v3.woff2",
+          "transferSize": 24208,
+          "encodedBodySize": 23908
         },
         {
           "name": "NotoSerifKR-Regular-latin.woff2",
@@ -1095,20 +1107,20 @@
           "encodedBodySize": 9364
         },
         {
-          "name": "Pretendard-Regular-latin.woff2",
-          "transferSize": 9508,
-          "encodedBodySize": 9208
-        },
-        {
           "name": "NotoSerifKR-Medium-latin.woff2",
           "transferSize": 11420,
           "encodedBodySize": 11120
+        },
+        {
+          "name": "Pretendard-Regular-latin.woff2",
+          "transferSize": 9508,
+          "encodedBodySize": 9208
         }
       ],
       "wordmarkRendered": {
-        "w": 678,
-        "h": 159,
-        "fontSize": "194.4px"
+        "w": 331,
+        "h": 40,
+        "fontSize": "32px"
       },
       "errors": []
     }
@@ -1122,7 +1134,7 @@
         "scrollWidth": 1440,
         "innerWidth": 1440,
         "heroHeight": 900,
-        "wordmarkSize": "194.4px",
+        "wordmarkSize": "32px",
         "h1": 1,
         "infoOpen": [
           true,
@@ -1241,7 +1253,7 @@
         "scrollWidth": 1440,
         "innerWidth": 1440,
         "heroHeight": 900,
-        "wordmarkSize": "194.4px",
+        "wordmarkSize": "32px",
         "h1": 1,
         "infoOpen": [
           true,
@@ -1359,7 +1371,7 @@
         "scrollWidth": 1440,
         "innerWidth": 1440,
         "heroHeight": 900,
-        "wordmarkSize": "194.4px",
+        "wordmarkSize": "32px",
         "h1": 1,
         "infoOpen": [
           true,
@@ -1477,12 +1489,12 @@
         "title": "nomore — nothing is more · 서울 연희동",
         "scrollWidth": 390,
         "innerWidth": 390,
-        "scrollHeight": 10353,
+        "scrollHeight": 10745,
         "mobileBar": true,
         "desktopReserve": false,
         "primaryNav": false,
         "heroHeight": 844,
-        "wordmarkSize": "95.55px",
+        "wordmarkSize": "32px",
         "tabs": 2,
         "infoOpen": [
           true,
@@ -1560,12 +1572,12 @@
         "title": "nomore — nothing is more · Yeonhui-dong, Seoul",
         "scrollWidth": 390,
         "innerWidth": 390,
-        "scrollHeight": 11063,
+        "scrollHeight": 11477,
         "mobileBar": true,
         "desktopReserve": false,
         "primaryNav": false,
         "heroHeight": 844,
-        "wordmarkSize": "95.55px",
+        "wordmarkSize": "32px",
         "tabs": 2,
         "infoOpen": [
           true,
@@ -1643,12 +1655,12 @@
         "title": "nomore — nothing is more · ソウル 延禧洞",
         "scrollWidth": 390,
         "innerWidth": 390,
-        "scrollHeight": 10723,
+        "scrollHeight": 11110,
         "mobileBar": true,
         "desktopReserve": false,
         "primaryNav": false,
         "heroHeight": 844,
-        "wordmarkSize": "95.55px",
+        "wordmarkSize": "32px",
         "tabs": 2,
         "infoOpen": [
           true,
@@ -1824,7 +1836,7 @@
         true
       ],
       "infoTextLen": 986,
-      "bodyTextLen": 4607,
+      "bodyTextLen": 4796,
       "menuBtnDisplay": "none"
     },
     "en": {
@@ -1849,7 +1861,7 @@
         true
       ],
       "infoTextLen": 1890,
-      "bodyTextLen": 8497,
+      "bodyTextLen": 8918,
       "menuBtnDisplay": "none"
     },
     "ja": {
@@ -1874,46 +1886,46 @@
         true
       ],
       "infoTextLen": 913,
-      "bodyTextLen": 4547,
+      "bodyTextLen": 4785,
       "menuBtnDisplay": "none"
     }
   },
   "sizes": {
     "disk_bytes": {
-      "index.html": 43117,
-      "en/index.html": 42017,
-      "ja/index.html": 45155,
-      "404.html": 2503,
-      "assets/site.css": 38482,
+      "index.html": 45212,
+      "en/index.html": 44098,
+      "ja/index.html": 47295,
+      "404.html": 2562,
+      "assets/site.css": 39103,
       "assets/app.js": 10433,
       "robots.txt": 75,
       "sitemap.xml": 1719,
       "llms.txt": 2358,
-      "fonts_all": 268277,
-      "images_all": 3901534,
-      "images_original_26": 3540719,
-      "dist_total": 4369434
+      "fonts_all": 271656,
+      "images_all": 3903768,
+      "images_original_26": 3542953,
+      "dist_total": 4382043
     },
     "first_load": {
       "ko": {
         "groups_decoded_bytes": {
-          "html": 43117,
-          "css": 38482,
+          "html": 45212,
+          "css": 39103,
           "js": 10433,
-          "font": 171552,
-          "image": 1142041,
+          "font": 174204,
+          "image": 1144275,
           "other": 0
         },
-        "initial_html_css_js_fonts": 263584,
-        "initial_total_including_loaded_images": 1405625,
+        "initial_html_css_js_fonts": 268952,
+        "initial_total_including_loaded_images": 1413227,
         "loaded_files": {
           "font": [
-            "BodoniModa-latin.woff2",
-            "NotoSerifKR-Medium-korean.woff2",
+            "BodoniModa-latin-v3.woff2",
+            "NotoSerifKR-Medium-korean-v3.woff2",
             "NotoSerifKR-Medium-latin.woff2",
-            "NotoSerifKR-Regular-korean-v2.woff2",
+            "NotoSerifKR-Regular-korean-v3.woff2",
             "NotoSerifKR-Regular-latin.woff2",
-            "Pretendard-Medium-korean-v2.woff2",
+            "Pretendard-Medium-korean-v3.woff2",
             "Pretendard-Medium-latin.woff2",
             "Pretendard-Regular-korean-v2.woff2",
             "Pretendard-Regular-latin.woff2"
@@ -1932,6 +1944,7 @@
             "nomore-04-table.jpg",
             "nomore-05-kitchen.jpg",
             "nomore-06-sofa.jpg",
+            "nomore-wordmark.png",
             "plan-nomore.png",
             "story-brick-hillside.jpg",
             "story-window-table.jpg"
@@ -1942,18 +1955,18 @@
       },
       "en": {
         "groups_decoded_bytes": {
-          "html": 42017,
-          "css": 38482,
+          "html": 44098,
+          "css": 39103,
           "js": 10433,
-          "font": 65360,
-          "image": 1142041,
+          "font": 65304,
+          "image": 1144275,
           "other": 0
         },
-        "initial_html_css_js_fonts": 156292,
-        "initial_total_including_loaded_images": 1298333,
+        "initial_html_css_js_fonts": 158938,
+        "initial_total_including_loaded_images": 1303213,
         "loaded_files": {
           "font": [
-            "BodoniModa-latin.woff2",
+            "BodoniModa-latin-v3.woff2",
             "NotoSerifKR-Medium-latin.woff2",
             "NotoSerifKR-Regular-latin.woff2",
             "Pretendard-Medium-latin.woff2",
@@ -1973,6 +1986,7 @@
             "nomore-04-table.jpg",
             "nomore-05-kitchen.jpg",
             "nomore-06-sofa.jpg",
+            "nomore-wordmark.png",
             "plan-nomore.png",
             "story-brick-hillside.jpg",
             "story-window-table.jpg"
@@ -1983,19 +1997,19 @@
       },
       "ja": {
         "groups_decoded_bytes": {
-          "html": 45155,
-          "css": 38482,
+          "html": 47295,
+          "css": 39103,
           "js": 10433,
-          "font": 155856,
-          "image": 1142041,
+          "font": 156524,
+          "image": 1144275,
           "other": 0
         },
-        "initial_html_css_js_fonts": 249926,
-        "initial_total_including_loaded_images": 1391967,
+        "initial_html_css_js_fonts": 253355,
+        "initial_total_including_loaded_images": 1397630,
         "loaded_files": {
           "font": [
-            "BodoniModa-latin.woff2",
-            "NotoSerifJP-Regular-v2.woff2",
+            "BodoniModa-latin-v3.woff2",
+            "NotoSerifJP-Regular-v3.woff2",
             "NotoSerifKR-Medium-latin.woff2",
             "NotoSerifKR-Regular-latin.woff2",
             "Pretendard-Medium-latin.woff2",
@@ -2015,6 +2029,7 @@
             "nomore-04-table.jpg",
             "nomore-05-kitchen.jpg",
             "nomore-06-sofa.jpg",
+            "nomore-wordmark.png",
             "plan-nomore.png",
             "story-brick-hillside.jpg",
             "story-window-table.jpg"

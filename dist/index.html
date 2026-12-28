@@ -20,9 +20,9 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" as="image" href="/images/hero-rooftop-dusk.jpg" fetchpriority="high">
-<link rel="preload" as="font" type="font/woff2" href="/fonts/BodoniModa-latin.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="/fonts/NotoSerifKR-Regular-korean-v2.woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=1b68cf483a">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/BodoniModa-latin-v3.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/NotoSerifKR-Regular-korean-v3.woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=f40e8255d3">
 <script>document.documentElement.classList.add('js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="nomore">
@@ -121,9 +121,9 @@
 
 <header class="site-header" id="site-header">
   <div class="header-inner">
-    <a class="wordmark" href="#top" aria-label="nomore">nomore</a>
+    <a class="wordmark" href="#top"><span class="logo-mark" aria-hidden="true"></span><span class="sr-only">nomore</span></a>
 
-    <nav class="primary-nav" id="primary-nav" aria-label="Sections"><a href="#story" data-spy="story" aria-label="이야기">STORY</a><a href="#spaces" data-spy="spaces" aria-label="객실">SPACES</a><a href="#hours" data-spy="hours" aria-label="하루">HOURS</a><a href="#voices" data-spy="voices" aria-label="후기">VOICES</a><a href="#info" data-spy="info" aria-label="안내">INFO</a></nav>
+    <nav class="primary-nav" id="primary-nav" aria-label="Sections"><a href="#story" data-spy="story" aria-label="이야기">STORY</a><a href="#spaces" data-spy="spaces" aria-label="객실">SPACES</a><a href="#hours" data-spy="hours" aria-label="하루">HOURS</a><a href="#voices" data-spy="voices" aria-label="후기">REVIEWS</a><a href="#info" data-spy="info" aria-label="안내">INFO</a></nav>
 
     <div class="header-actions">
       <div class="lang-switch" role="group" aria-label="언어"><a href="/" hreflang="ko" lang="ko" data-lang="ko" class="is-active" aria-current="page">KR</a><span class="sep" aria-hidden="true">/</span><a href="/en/" hreflang="en" lang="en" data-lang="en">EN</a><span class="sep" aria-hidden="true">/</span><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">JP</a></div>
@@ -137,12 +137,12 @@
 
 <div class="mobile-menu" id="mobile-menu" hidden>
   <div class="mm-head">
-    <a class="wordmark" href="#top" data-menu-link>nomore</a>
+    <a class="wordmark" href="#top" data-menu-link><span class="logo-mark" aria-hidden="true"></span><span class="sr-only">nomore</span></a>
     <button class="mm-close" id="mm-close" type="button" aria-label="메뉴 닫기">
       <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
     </button>
   </div>
-  <nav class="mm-nav" id="mm-nav" aria-label="Sections"><a href="#story" data-menu-link><span class="mm-no">01</span><span class="mm-label">이야기</span><span class="mm-en">STORY</span></a><a href="#spaces" data-menu-link><span class="mm-no">02</span><span class="mm-label">객실</span><span class="mm-en">SPACES</span></a><a href="#hours" data-menu-link><span class="mm-no">03</span><span class="mm-label">하루</span><span class="mm-en">HOURS</span></a><a href="#voices" data-menu-link><span class="mm-no">04</span><span class="mm-label">후기</span><span class="mm-en">VOICES</span></a><a href="#info" data-menu-link><span class="mm-no">05</span><span class="mm-label">안내</span><span class="mm-en">INFO</span></a></nav>
+  <nav class="mm-nav" id="mm-nav" aria-label="Sections"><a href="#story" data-menu-link><span class="mm-no">01</span><span class="mm-label">이야기</span><span class="mm-en">STORY</span></a><a href="#spaces" data-menu-link><span class="mm-no">02</span><span class="mm-label">객실</span><span class="mm-en">SPACES</span></a><a href="#hours" data-menu-link><span class="mm-no">03</span><span class="mm-label">하루</span><span class="mm-en">HOURS</span></a><a href="#voices" data-menu-link><span class="mm-no">04</span><span class="mm-label">후기</span><span class="mm-en">REVIEWS</span></a><a href="#info" data-menu-link><span class="mm-no">05</span><span class="mm-label">안내</span><span class="mm-en">INFO</span></a></nav>
   <div class="mm-foot">
     <a class="btn-solid mm-reserve" data-reserve href="https://www.stayfolio.com/findstay/nomore" target="_blank" rel="noopener" aria-label="스테이폴리오에서 예약하기"><span>스테이폴리오에서 예약하기</span></a>
     <div class="mm-contact">
@@ -159,7 +159,7 @@
     <div class="hero-inner">
       <div class="hero-copy">
         <p class="hero-eyebrow">Red Brick House #1 · Yeonhui-dong, Seoul</p>
-        <h1 class="hero-wordmark">nomore</h1>
+        <h1 class="hero-wordmark"><span class="logo-mark" aria-hidden="true"></span><span class="sr-only">nomore</span></h1>
         <div class="hero-meta">
           <p class="hero-slogan">nothing is more</p>
           <p class="hero-loc">서울 서대문구 연희동</p>
@@ -244,9 +244,9 @@
       <div class="walk" data-reveal>
         <div class="walk-head">
           <h3>연희동 산책 메모</h3>
-          <p>노모어에서 내려와 걸어볼 수 있는, 묵사마의 블로그에 기록된 연희동 가게들입니다. 운영 시간은 방문 전에 확인해 주세요.</p>
+          <p>노모어에서 내려와 걸어볼 수 있는, 디자인트립에 기록된 연희동·홍제천 인근 가게들입니다. 운영 시간은 방문 전에 확인해 주세요.</p>
         </div>
-        <ul class="walk-list" id="walk-list"><li class="walk-item"><p class="w-name">시노라 카페 연희</p><p class="w-cat">브런치 카페</p><p class="w-note">킷사텐 분위기의 연희동 카페</p><a href="https://blog.naver.com/archiry/224217344343" target="_blank" rel="noopener">블로그 글 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li class="walk-item"><p class="w-name">릿 카운터</p><p class="w-cat">브런치 카페</p><p class="w-note">새로 생겼지만 오래 다니고 싶은 가게</p><a href="https://blog.naver.com/archiry/224435720189" target="_blank" rel="noopener">블로그 글 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li class="walk-item"><p class="w-name">화북</p><p class="w-cat">탄탄멘</p><p class="w-note">홍제천 근처의 탄탄멘 전문점</p><a href="https://blog.naver.com/archiry/224449137040" target="_blank" rel="noopener">블로그 글 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li class="walk-item"><p class="w-name">루이지</p><p class="w-cat">화덕피자</p><p class="w-note">동네 화덕피자 집</p><a href="https://blog.naver.com/archiry/224469355398" target="_blank" rel="noopener">블로그 글 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul>
+        <ul class="walk-list" id="walk-list"><li class="walk-item"><p class="w-name">시노라 카페 연희</p><p class="w-cat">브런치 카페</p><p class="w-note">킷사텐 분위기의 연희동 카페</p><a href="https://www.designtrip.kr/dt-post/?bmode=view&amp;idx=177088681" target="_blank" rel="noopener">디자인트립 글 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li class="walk-item"><p class="w-name">릿 카운터</p><p class="w-cat">브런치 카페</p><p class="w-note">새로 생겼지만 오래 다니고 싶은 가게</p><a href="https://www.designtrip.kr/dt-post/?bmode=view&amp;idx=177088695" target="_blank" rel="noopener">디자인트립 글 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li class="walk-item"><p class="w-name">화북</p><p class="w-cat">탄탄멘</p><p class="w-note">홍제천 근처의 탄탄멘 전문점</p><a href="https://www.designtrip.kr/dt-post/?bmode=view&amp;idx=177088697" target="_blank" rel="noopener">디자인트립 글 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li class="walk-item"><p class="w-name">루이지</p><p class="w-cat">화덕피자</p><p class="w-note">동네 화덕피자 집</p><a href="https://www.designtrip.kr/dt-post/?bmode=view&amp;idx=177126519" target="_blank" rel="noopener">디자인트립 글 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li class="walk-item"><p class="w-name">마나스</p><p class="w-cat">커리 · 샌드위치</p><p class="w-note">홍제천 인근, 창 앞에 주방을 둔 집</p><a href="https://www.designtrip.kr/dt-manas" target="_blank" rel="noopener">디자인트립 글 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li class="walk-item"><p class="w-name">오쿠라</p><p class="w-cat">가정식</p><p class="w-note">홍제천변의 따뜻한 집밥</p><a href="https://www.designtrip.kr/dt-post/?bmode=view&amp;idx=177088480" target="_blank" rel="noopener">디자인트립 글 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li class="walk-item"><p class="w-name">위어도우</p><p class="w-cat">비건 화덕피자</p><p class="w-note">피자 위에 담긴 철학, 연희동 비건 피자집</p><a href="https://www.designtrip.kr/dt-post/?bmode=view&amp;idx=177088485" target="_blank" rel="noopener">디자인트립 글 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li class="walk-item"><p class="w-name">우동카덴</p><p class="w-cat">우동</p><p class="w-note">정호영 셰프의 우동 전문점</p><a href="https://www.designtrip.kr/dt-post/?bmode=view&amp;idx=177088277" target="_blank" rel="noopener">디자인트립 글 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul>
         <p class="address-note">숙소의 상세 주소는 예약 확정 후 스테이폴리오에서 안내됩니다.</p>
       </div>
     </div>
@@ -256,7 +256,7 @@
     <div class="wrap">
       <header class="sec-head" data-reveal>
         <span class="sec-no">04</span>
-        <span class="sec-label">VOICES</span>
+        <span class="sec-label">REVIEWS</span>
         <span class="sec-rule" aria-hidden="true"></span>
       </header>
       <div class="voices-top" data-reveal>
@@ -327,16 +327,16 @@
   <div class="wrap">
     <div class="footer-top">
       <div class="footer-brand">
-        <p class="footer-wordmark">nomore</p>
+        <p class="footer-wordmark"><span class="logo-mark" aria-hidden="true"></span><span class="sr-only">nomore</span></p>
         <p class="footer-slogan">nothing is more</p>
       </div>
       <div class="footer-cols">
         <div class="footer-col">
           <h4>예약</h4>
           <ul>
-            <li><a href="https://www.stayfolio.com/findstay/nomore" target="_blank" rel="noopener">Stayfolio · KR</a></li>
-            <li><a href="https://www.stayfolio.com/en/findstay/nomore" target="_blank" rel="noopener">Stayfolio · EN</a></li>
-            <li><a href="https://www.stayfolio.jp/findstay/nomore" target="_blank" rel="noopener">Stayfolio · JP</a></li>
+            <li><a href="https://www.stayfolio.com/findstay/nomore" target="_blank" rel="noopener">STAYFOLIO · KR</a></li>
+            <li><a href="https://www.stayfolio.com/en/findstay/nomore" target="_blank" rel="noopener">STAYFOLIO · EN</a></li>
+            <li><a href="https://www.stayfolio.jp/findstay/nomore" target="_blank" rel="noopener">STAYFOLIO · JP</a></li>
           </ul>
         </div>
         <div class="footer-col">

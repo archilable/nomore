@@ -221,7 +221,7 @@ def check_static_files(report: dict):
     }
     res["redirects"] = (DIST / "_redirects").read_text(encoding="utf-8").strip().splitlines()
     res["llms_has"] = {k: k in (DIST / "llms.txt").read_text(encoding="utf-8") for k in
-                       ["# nomore", "nothing is more", "Check-in 16:00", "Stayfolio", ROUTES["en"], ROUTES["ja"]]}
+                       ["# nomore", "nothing is more", "Check-in 16:00", "STAYFOLIO", ROUTES["en"], ROUTES["ja"]]}
     try:
         import xml.etree.ElementTree as ET
         root = ET.fromstring((DIST / "sitemap.xml").read_text(encoding="utf-8"))
@@ -982,14 +982,14 @@ def summarize(report: dict):
             issues.append(f"fonts {lang}")
         loaded = set(f["loaded_files"])
         expected = {
-            "ko": {"BodoniModa-latin.woff2", "NotoSerifKR-Regular-latin.woff2", "NotoSerifKR-Regular-korean-v2.woff2",
-                   "NotoSerifKR-Medium-latin.woff2", "NotoSerifKR-Medium-korean.woff2",
+            "ko": {"BodoniModa-latin-v3.woff2", "NotoSerifKR-Regular-latin.woff2", "NotoSerifKR-Regular-korean-v3.woff2",
+                   "NotoSerifKR-Medium-latin.woff2", "NotoSerifKR-Medium-korean-v3.woff2",
                    "Pretendard-Regular-latin.woff2", "Pretendard-Regular-korean-v2.woff2",
-                   "Pretendard-Medium-latin.woff2", "Pretendard-Medium-korean-v2.woff2"},
-            "en": {"BodoniModa-latin.woff2", "NotoSerifKR-Regular-latin.woff2", "NotoSerifKR-Medium-latin.woff2",
+                   "Pretendard-Medium-latin.woff2", "Pretendard-Medium-korean-v3.woff2"},
+            "en": {"BodoniModa-latin-v3.woff2", "NotoSerifKR-Regular-latin.woff2", "NotoSerifKR-Medium-latin.woff2",
                    "Pretendard-Regular-latin.woff2", "Pretendard-Medium-latin.woff2"},
-            "ja": {"BodoniModa-latin.woff2", "NotoSerifKR-Regular-latin.woff2", "NotoSerifKR-Medium-latin.woff2",
-                   "NotoSerifJP-Regular-v2.woff2", "Pretendard-Regular-latin.woff2", "Pretendard-Medium-latin.woff2"},
+            "ja": {"BodoniModa-latin-v3.woff2", "NotoSerifKR-Regular-latin.woff2", "NotoSerifKR-Medium-latin.woff2",
+                   "NotoSerifJP-Regular-v3.woff2", "Pretendard-Regular-latin.woff2", "Pretendard-Medium-latin.woff2"},
         }[lang]
         if loaded != expected:
             issues.append(f"font files {lang}: {sorted(loaded ^ expected)}")
