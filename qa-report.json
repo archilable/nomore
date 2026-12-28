@@ -1,0 +1,2030 @@
+{
+  "generated_at": "2026-12-28T19:54:38",
+  "domain": "https://nomore.archilable.com",
+  "routes": {
+    "ko": "/",
+    "en": "/en/",
+    "ja": "/ja/"
+  },
+  "source_grep": {
+    "ko": {
+      "path": "dist/index.html",
+      "bytes": 42679,
+      "checked_strings": [
+        "오래된 붉은 벽돌집을,",
+        "2층의 nomore wander는 두 분이 머무는 복층 객실입니다",
+        "공간은 만들어지는 것보다, 머무른 사람들의 시간으로 조",
+        "머무는 데 필요한 것들."
+      ],
+      "missing": [],
+      "has_prompt_link": false,
+      "has_data_i18n": false,
+      "has_site_data_js": false,
+      "html_lang": "ko",
+      "title": "nomore — nothing is more · 서울 연희동"
+    },
+    "en": {
+      "path": "dist/en/index.html",
+      "bytes": 41536,
+      "checked_strings": [
+        "An old red-brick house,",
+        "The second-floor duplex nomore wande",
+        "Perhaps a space is not finishe",
+        "Things you need to know."
+      ],
+      "missing": [],
+      "has_prompt_link": false,
+      "has_data_i18n": false,
+      "has_site_data_js": false,
+      "html_lang": "en",
+      "title": "nomore — nothing is more · Yeonhui-dong, Seoul"
+    },
+    "ja": {
+      "path": "dist/ja/index.html",
+      "bytes": 44592,
+      "checked_strings": [
+        "古い赤レンガの家を、",
+        "2階のnomore wanderは、お二人でお泊まりいただくメゾネットタ",
+        "空間はつくられた瞬間に完成するのではなく、そこに滞在した人々",
+        "滞在に必要なこと。"
+      ],
+      "missing": [],
+      "has_prompt_link": false,
+      "has_data_i18n": false,
+      "has_site_data_js": false,
+      "html_lang": "ja",
+      "title": "nomore — nothing is more · ソウル 延禧洞"
+    }
+  },
+  "static_files": {
+    "missing_files": [],
+    "robots_txt": "User-agent: *\nAllow: /\n\nSitemap: https://nomore.archilable.com/sitemap.xml",
+    "cname": "nomore.archilable.com",
+    "headers_contains": {
+      "nosniff": true,
+      "images_cache": true,
+      "fonts_cache": true
+    },
+    "redirects": [
+      "# Cloudflare Pages / Netlify redirects (only the aliases that matter)",
+      "/kr       /           301",
+      "/kr/*     /:splat     301",
+      "/ko       /           301",
+      "/ko/*     /:splat     301",
+      "/jp       /ja/        301",
+      "/jp/*     /ja/:splat  301"
+    ],
+    "llms_has": {
+      "# nomore": true,
+      "nothing is more": true,
+      "Check-in 16:00": true,
+      "Stayfolio": true,
+      "/en/": true,
+      "/ja/": true
+    },
+    "sitemap": {
+      "valid_xml": true,
+      "urls": [
+        {
+          "loc": "https://nomore.archilable.com/",
+          "alternates": {
+            "ko": "https://nomore.archilable.com/",
+            "en": "https://nomore.archilable.com/en/",
+            "ja": "https://nomore.archilable.com/ja/",
+            "x-default": "https://nomore.archilable.com/"
+          }
+        },
+        {
+          "loc": "https://nomore.archilable.com/en/",
+          "alternates": {
+            "ko": "https://nomore.archilable.com/",
+            "en": "https://nomore.archilable.com/en/",
+            "ja": "https://nomore.archilable.com/ja/",
+            "x-default": "https://nomore.archilable.com/"
+          }
+        },
+        {
+          "loc": "https://nomore.archilable.com/ja/",
+          "alternates": {
+            "ko": "https://nomore.archilable.com/",
+            "en": "https://nomore.archilable.com/en/",
+            "ja": "https://nomore.archilable.com/ja/",
+            "x-default": "https://nomore.archilable.com/"
+          }
+        }
+      ]
+    },
+    "webmanifest": {
+      "name": "nomore",
+      "short_name": "nomore",
+      "description": "서울 서대문구 연희동의 오래된 붉은 벽돌집을 고쳐 낸 2인 스테이, nomore. 1층 nomore와 복층·루프탑 객실 nomore wander.",
+      "lang": "ko",
+      "dir": "ltr",
+      "start_url": "/",
+      "scope": "/",
+      "display": "standalone",
+      "background_color": "#E6E7E4",
+      "theme_color": "#E6E7E4",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        },
+        {
+          "src": "/icons/icon-512.png",
+          "sizes": "512x512",
+          "type": "image/png",
+          "purpose": "any"
+        },
+        {
+          "src": "/favicon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    "og_images": {
+      "ko": {
+        "size": [
+          1200,
+          630
+        ],
+        "bytes": 119474,
+        "format": "JPEG"
+      },
+      "en": {
+        "size": [
+          1200,
+          630
+        ],
+        "bytes": 121456,
+        "format": "JPEG"
+      },
+      "ja": {
+        "size": [
+          1200,
+          630
+        ],
+        "bytes": 119885,
+        "format": "JPEG"
+      }
+    },
+    "apple_touch_icon_size": [
+      180,
+      180
+    ],
+    "404": {
+      "noindex": true,
+      "has_trilingual_links": true
+    }
+  },
+  "html_documents": {
+    "anchors": {
+      "ko": {
+        "count": 38,
+        "bad": [],
+        "external": [
+          "https://blog.naver.com/archiry",
+          "https://blog.naver.com/archiry/224217344343",
+          "https://blog.naver.com/archiry/224435720189",
+          "https://blog.naver.com/archiry/224449137040",
+          "https://blog.naver.com/archiry/224469355398",
+          "https://www.instagram.com/nomore_wander/",
+          "https://www.stayfolio.com/en/findstay/nomore",
+          "https://www.stayfolio.com/findstay/nomore",
+          "https://www.stayfolio.jp/findstay/nomore"
+        ],
+        "mailto": [
+          "mailto:nomore.wander@gmail.com"
+        ],
+        "tel": [
+          "tel:+821029360677"
+        ]
+      },
+      "en": {
+        "count": 38,
+        "bad": [],
+        "external": [
+          "https://blog.naver.com/archiry",
+          "https://blog.naver.com/archiry/224217344343",
+          "https://blog.naver.com/archiry/224435720189",
+          "https://blog.naver.com/archiry/224449137040",
+          "https://blog.naver.com/archiry/224469355398",
+          "https://www.instagram.com/nomore_wander/",
+          "https://www.stayfolio.com/en/findstay/nomore",
+          "https://www.stayfolio.com/findstay/nomore",
+          "https://www.stayfolio.jp/findstay/nomore"
+        ],
+        "mailto": [
+          "mailto:nomore.wander@gmail.com"
+        ],
+        "tel": [
+          "tel:+821029360677"
+        ]
+      },
+      "ja": {
+        "count": 38,
+        "bad": [],
+        "external": [
+          "https://blog.naver.com/archiry",
+          "https://blog.naver.com/archiry/224217344343",
+          "https://blog.naver.com/archiry/224435720189",
+          "https://blog.naver.com/archiry/224449137040",
+          "https://blog.naver.com/archiry/224469355398",
+          "https://www.instagram.com/nomore_wander/",
+          "https://www.stayfolio.com/en/findstay/nomore",
+          "https://www.stayfolio.com/findstay/nomore",
+          "https://www.stayfolio.jp/findstay/nomore"
+        ],
+        "mailto": [
+          "mailto:nomore.wander@gmail.com"
+        ],
+        "tel": [
+          "tel:+821029360677"
+        ]
+      },
+      "404": {
+        "count": 7,
+        "bad": [],
+        "external": [],
+        "mailto": [],
+        "tel": []
+      }
+    },
+    "meta": {
+      "ko": {
+        "lang": "ko",
+        "title": "nomore — nothing is more · 서울 연희동",
+        "description": "서울 서대문구 연희동의 오래된 붉은 벽돌집을 고쳐 낸 2인 스테이, nomore. 1층 nomore와 복층·루프탑 객실 nomore wander.",
+        "robots": "index,follow,max-image-preview:large",
+        "canonical": "https://nomore.archilable.com/",
+        "hreflang": {
+          "ko": "https://nomore.archilable.com/",
+          "en": "https://nomore.archilable.com/en/",
+          "ja": "https://nomore.archilable.com/ja/",
+          "x-default": "https://nomore.archilable.com/"
+        },
+        "og_title": "nomore — nothing is more · 서울 연희동",
+        "og_description": "서울 서대문구 연희동의 오래된 붉은 벽돌집을 고쳐 낸 2인 스테이, nomore. 1층 nomore와 복층·루프탑 객실 nomore wander.",
+        "og_url": "https://nomore.archilable.com/",
+        "og_image": "https://nomore.archilable.com/images/og/nomore-og-ko.jpg",
+        "og_image_w": "1200",
+        "og_image_h": "630",
+        "og_locale": "ko_KR",
+        "twitter_card": "summary_large_image",
+        "twitter_image": "https://nomore.archilable.com/images/og/nomore-og-ko.jpg",
+        "canonical_ok": true,
+        "hreflang_ok": true,
+        "og_image_local_exists": true,
+        "h1_count": 1
+      },
+      "en": {
+        "lang": "en",
+        "title": "nomore — nothing is more · Yeonhui-dong, Seoul",
+        "description": "nomore is a two-guest stay in a restored red-brick house in Yeonhui-dong, Seoul. nomore on the first floor, and the duplex nomore wander with a private rooftop.",
+        "robots": "index,follow,max-image-preview:large",
+        "canonical": "https://nomore.archilable.com/en/",
+        "hreflang": {
+          "ko": "https://nomore.archilable.com/",
+          "en": "https://nomore.archilable.com/en/",
+          "ja": "https://nomore.archilable.com/ja/",
+          "x-default": "https://nomore.archilable.com/"
+        },
+        "og_title": "nomore — nothing is more · Yeonhui-dong, Seoul",
+        "og_description": "nomore is a two-guest stay in a restored red-brick house in Yeonhui-dong, Seoul. nomore on the first floor, and the duplex nomore wander with a private rooftop.",
+        "og_url": "https://nomore.archilable.com/en/",
+        "og_image": "https://nomore.archilable.com/images/og/nomore-og-en.jpg",
+        "og_image_w": "1200",
+        "og_image_h": "630",
+        "og_locale": "en_US",
+        "twitter_card": "summary_large_image",
+        "twitter_image": "https://nomore.archilable.com/images/og/nomore-og-en.jpg",
+        "canonical_ok": true,
+        "hreflang_ok": true,
+        "og_image_local_exists": true,
+        "h1_count": 1
+      },
+      "ja": {
+        "lang": "ja",
+        "title": "nomore — nothing is more · ソウル 延禧洞",
+        "description": "ソウル市西大門区延禧洞の古い赤レンガの家を改修した、2名定員のステイ nomore。1階のnomoreと、専用ルーフトップ付きメゾネットのnomore wander。",
+        "robots": "index,follow,max-image-preview:large",
+        "canonical": "https://nomore.archilable.com/ja/",
+        "hreflang": {
+          "ko": "https://nomore.archilable.com/",
+          "en": "https://nomore.archilable.com/en/",
+          "ja": "https://nomore.archilable.com/ja/",
+          "x-default": "https://nomore.archilable.com/"
+        },
+        "og_title": "nomore — nothing is more · ソウル 延禧洞",
+        "og_description": "ソウル市西大門区延禧洞の古い赤レンガの家を改修した、2名定員のステイ nomore。1階のnomoreと、専用ルーフトップ付きメゾネットのnomore wander。",
+        "og_url": "https://nomore.archilable.com/ja/",
+        "og_image": "https://nomore.archilable.com/images/og/nomore-og-ja.jpg",
+        "og_image_w": "1200",
+        "og_image_h": "630",
+        "og_locale": "ja_JP",
+        "twitter_card": "summary_large_image",
+        "twitter_image": "https://nomore.archilable.com/images/og/nomore-og-ja.jpg",
+        "canonical_ok": true,
+        "hreflang_ok": true,
+        "og_image_local_exists": true,
+        "h1_count": 1
+      },
+      "404": {
+        "lang": "ko",
+        "title": "404 — nomore",
+        "description": "페이지를 찾을 수 없습니다 — nomore",
+        "robots": "noindex,follow",
+        "canonical": null,
+        "hreflang": {},
+        "og_title": null,
+        "og_description": null,
+        "og_url": null,
+        "og_image": null,
+        "og_image_w": null,
+        "og_image_h": null,
+        "og_locale": null,
+        "twitter_card": null,
+        "twitter_image": null
+      }
+    },
+    "jsonld": {
+      "ko": {
+        "checks": {
+          "type": true,
+          "name": true,
+          "slogan": true,
+          "telephone": true,
+          "email": true,
+          "priceRange": true,
+          "checkinTime": true,
+          "checkoutTime": true,
+          "no_street_address": true,
+          "no_coordinates": true,
+          "address_only_dong": true,
+          "sameAs_4": true
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "서울특별시",
+          "addressLocality": "서대문구 연희동",
+          "addressCountry": "KR"
+        },
+        "all_ok": true
+      },
+      "en": {
+        "checks": {
+          "type": true,
+          "name": true,
+          "slogan": true,
+          "telephone": true,
+          "email": true,
+          "priceRange": true,
+          "checkinTime": true,
+          "checkoutTime": true,
+          "no_street_address": true,
+          "no_coordinates": true,
+          "address_only_dong": true,
+          "sameAs_4": true
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Seoul",
+          "addressLocality": "Yeonhui-dong, Seodaemun-gu",
+          "addressCountry": "KR"
+        },
+        "all_ok": true
+      },
+      "ja": {
+        "checks": {
+          "type": true,
+          "name": true,
+          "slogan": true,
+          "telephone": true,
+          "email": true,
+          "priceRange": true,
+          "checkinTime": true,
+          "checkoutTime": true,
+          "no_street_address": true,
+          "no_coordinates": true,
+          "address_only_dong": true,
+          "sameAs_4": true
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "ソウル特別市",
+          "addressLocality": "西大門区 延禧洞",
+          "addressCountry": "KR"
+        },
+        "all_ok": true
+      }
+    },
+    "all_ok": true
+  },
+  "overflow_matrix": [
+    {
+      "scrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "innerWidth": 320,
+      "heroWordmarkSize": "88px",
+      "infoOpen": 1,
+      "mobileBar": "flex",
+      "primaryNav": "none",
+      "reserveBtn": "none",
+      "menuBtn": "flex",
+      "lang": "ko",
+      "width": 320,
+      "overflow": 0,
+      "body_overflow": 0,
+      "errors": []
+    },
+    {
+      "scrollWidth": 768,
+      "bodyScrollWidth": 768,
+      "innerWidth": 768,
+      "heroWordmarkSize": "118px",
+      "infoOpen": 1,
+      "mobileBar": "flex",
+      "primaryNav": "none",
+      "reserveBtn": "none",
+      "menuBtn": "flex",
+      "lang": "ko",
+      "width": 768,
+      "overflow": 0,
+      "body_overflow": 0,
+      "errors": []
+    },
+    {
+      "scrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "innerWidth": 1024,
+      "heroWordmarkSize": "138.24px",
+      "infoOpen": 7,
+      "mobileBar": "none",
+      "primaryNav": "flex",
+      "reserveBtn": "flex",
+      "menuBtn": "none",
+      "lang": "ko",
+      "width": 1024,
+      "overflow": 0,
+      "body_overflow": 0,
+      "errors": []
+    },
+    {
+      "scrollWidth": 1920,
+      "bodyScrollWidth": 1920,
+      "innerWidth": 1920,
+      "heroWordmarkSize": "214px",
+      "infoOpen": 7,
+      "mobileBar": "none",
+      "primaryNav": "flex",
+      "reserveBtn": "flex",
+      "menuBtn": "none",
+      "lang": "ko",
+      "width": 1920,
+      "overflow": 0,
+      "body_overflow": 0,
+      "errors": []
+    },
+    {
+      "scrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "innerWidth": 320,
+      "heroWordmarkSize": "88px",
+      "infoOpen": 1,
+      "mobileBar": "flex",
+      "primaryNav": "none",
+      "reserveBtn": "none",
+      "menuBtn": "flex",
+      "lang": "en",
+      "width": 320,
+      "overflow": 0,
+      "body_overflow": 0,
+      "errors": []
+    },
+    {
+      "scrollWidth": 768,
+      "bodyScrollWidth": 768,
+      "innerWidth": 768,
+      "heroWordmarkSize": "118px",
+      "infoOpen": 1,
+      "mobileBar": "flex",
+      "primaryNav": "none",
+      "reserveBtn": "none",
+      "menuBtn": "flex",
+      "lang": "en",
+      "width": 768,
+      "overflow": 0,
+      "body_overflow": 0,
+      "errors": []
+    },
+    {
+      "scrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "innerWidth": 1024,
+      "heroWordmarkSize": "138.24px",
+      "infoOpen": 7,
+      "mobileBar": "none",
+      "primaryNav": "flex",
+      "reserveBtn": "flex",
+      "menuBtn": "none",
+      "lang": "en",
+      "width": 1024,
+      "overflow": 0,
+      "body_overflow": 0,
+      "errors": []
+    },
+    {
+      "scrollWidth": 1920,
+      "bodyScrollWidth": 1920,
+      "innerWidth": 1920,
+      "heroWordmarkSize": "214px",
+      "infoOpen": 7,
+      "mobileBar": "none",
+      "primaryNav": "flex",
+      "reserveBtn": "flex",
+      "menuBtn": "none",
+      "lang": "en",
+      "width": 1920,
+      "overflow": 0,
+      "body_overflow": 0,
+      "errors": []
+    },
+    {
+      "scrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "innerWidth": 320,
+      "heroWordmarkSize": "88px",
+      "infoOpen": 1,
+      "mobileBar": "flex",
+      "primaryNav": "none",
+      "reserveBtn": "none",
+      "menuBtn": "flex",
+      "lang": "ja",
+      "width": 320,
+      "overflow": 0,
+      "body_overflow": 0,
+      "errors": []
+    },
+    {
+      "scrollWidth": 768,
+      "bodyScrollWidth": 768,
+      "innerWidth": 768,
+      "heroWordmarkSize": "118px",
+      "infoOpen": 1,
+      "mobileBar": "flex",
+      "primaryNav": "none",
+      "reserveBtn": "none",
+      "menuBtn": "flex",
+      "lang": "ja",
+      "width": 768,
+      "overflow": 0,
+      "body_overflow": 0,
+      "errors": []
+    },
+    {
+      "scrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "innerWidth": 1024,
+      "heroWordmarkSize": "138.24px",
+      "infoOpen": 7,
+      "mobileBar": "none",
+      "primaryNav": "flex",
+      "reserveBtn": "flex",
+      "menuBtn": "none",
+      "lang": "ja",
+      "width": 1024,
+      "overflow": 0,
+      "body_overflow": 0,
+      "errors": []
+    },
+    {
+      "scrollWidth": 1920,
+      "bodyScrollWidth": 1920,
+      "innerWidth": 1920,
+      "heroWordmarkSize": "214px",
+      "infoOpen": 7,
+      "mobileBar": "none",
+      "primaryNav": "flex",
+      "reserveBtn": "flex",
+      "menuBtn": "none",
+      "lang": "ja",
+      "width": 1920,
+      "overflow": 0,
+      "body_overflow": 0,
+      "errors": []
+    }
+  ],
+  "fonts": {
+    "ko": {
+      "responses": [
+        [
+          "BodoniModa-latin.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ],
+        [
+          "NotoSerifKR-Medium-korean.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ],
+        [
+          "NotoSerifKR-Medium-latin.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ],
+        [
+          "NotoSerifKR-Regular-korean.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ],
+        [
+          "NotoSerifKR-Regular-latin.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ],
+        [
+          "Pretendard-Medium-korean.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ],
+        [
+          "Pretendard-Medium-latin.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ],
+        [
+          "Pretendard-Regular-korean.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ],
+        [
+          "Pretendard-Regular-latin.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ]
+      ],
+      "all_200": true,
+      "loaded_files": [
+        "BodoniModa-latin.woff2",
+        "NotoSerifKR-Medium-korean.woff2",
+        "NotoSerifKR-Medium-latin.woff2",
+        "NotoSerifKR-Regular-korean.woff2",
+        "NotoSerifKR-Regular-latin.woff2",
+        "Pretendard-Medium-korean.woff2",
+        "Pretendard-Medium-latin.woff2",
+        "Pretendard-Regular-korean.woff2",
+        "Pretendard-Regular-latin.woff2"
+      ],
+      "bodyFont": "\"Noto Serif KR\", \"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif JP\", serif",
+      "wordmarkFont": "\"Bodoni Moda\", \"Noto Serif KR\", \"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif JP\", serif",
+      "checks": {
+        "bodoni": true,
+        "notoKR400": true,
+        "notoKR500": true,
+        "pretendard": true,
+        "notoJP": true
+      },
+      "opticalSizing": "none",
+      "fontSynthesis": "weight style small-caps",
+      "faces": [
+        {
+          "family": "Bodoni Moda",
+          "weight": "400 900",
+          "status": "loaded"
+        },
+        {
+          "family": "Noto Serif KR",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Noto Serif KR",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Noto Serif KR",
+          "weight": "500",
+          "status": "loaded"
+        },
+        {
+          "family": "Noto Serif KR",
+          "weight": "500",
+          "status": "loaded"
+        },
+        {
+          "family": "Pretendard",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Pretendard",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Pretendard",
+          "weight": "500",
+          "status": "loaded"
+        },
+        {
+          "family": "Pretendard",
+          "weight": "500",
+          "status": "loaded"
+        },
+        {
+          "family": "Noto Serif JP",
+          "weight": "400 600",
+          "status": "unloaded"
+        }
+      ],
+      "resourceFonts": [
+        {
+          "name": "BodoniModa-latin.woff2",
+          "transferSize": 24284,
+          "encodedBodySize": 23984
+        },
+        {
+          "name": "NotoSerifKR-Regular-korean.woff2",
+          "transferSize": 63300,
+          "encodedBodySize": 63000
+        },
+        {
+          "name": "Pretendard-Regular-korean.woff2",
+          "transferSize": 14800,
+          "encodedBodySize": 14500
+        },
+        {
+          "name": "Pretendard-Medium-korean.woff2",
+          "transferSize": 9384,
+          "encodedBodySize": 9084
+        },
+        {
+          "name": "Pretendard-Medium-latin.woff2",
+          "transferSize": 9664,
+          "encodedBodySize": 9364
+        },
+        {
+          "name": "NotoSerifKR-Medium-korean.woff2",
+          "transferSize": 18624,
+          "encodedBodySize": 18324
+        },
+        {
+          "name": "Pretendard-Regular-latin.woff2",
+          "transferSize": 9508,
+          "encodedBodySize": 9208
+        },
+        {
+          "name": "NotoSerifKR-Regular-latin.woff2",
+          "transferSize": 12004,
+          "encodedBodySize": 11704
+        },
+        {
+          "name": "NotoSerifKR-Medium-latin.woff2",
+          "transferSize": 11420,
+          "encodedBodySize": 11120
+        }
+      ],
+      "wordmarkRendered": {
+        "w": 678,
+        "h": 159,
+        "fontSize": "194.4px"
+      },
+      "errors": []
+    },
+    "en": {
+      "responses": [
+        [
+          "BodoniModa-latin.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ],
+        [
+          "NotoSerifKR-Medium-latin.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ],
+        [
+          "NotoSerifKR-Regular-latin.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ],
+        [
+          "Pretendard-Medium-latin.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ],
+        [
+          "Pretendard-Regular-latin.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ]
+      ],
+      "all_200": true,
+      "loaded_files": [
+        "BodoniModa-latin.woff2",
+        "NotoSerifKR-Medium-latin.woff2",
+        "NotoSerifKR-Regular-latin.woff2",
+        "Pretendard-Medium-latin.woff2",
+        "Pretendard-Regular-latin.woff2"
+      ],
+      "bodyFont": "\"Noto Serif KR\", \"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif JP\", serif",
+      "wordmarkFont": "\"Bodoni Moda\", \"Noto Serif KR\", \"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif JP\", serif",
+      "checks": {
+        "bodoni": true,
+        "notoKR400": true,
+        "notoKR500": true,
+        "pretendard": true,
+        "notoJP": true
+      },
+      "opticalSizing": "none",
+      "fontSynthesis": "weight style small-caps",
+      "faces": [
+        {
+          "family": "Bodoni Moda",
+          "weight": "400 900",
+          "status": "loaded"
+        },
+        {
+          "family": "Noto Serif KR",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Noto Serif KR",
+          "weight": "400",
+          "status": "unloaded"
+        },
+        {
+          "family": "Noto Serif KR",
+          "weight": "500",
+          "status": "loaded"
+        },
+        {
+          "family": "Noto Serif KR",
+          "weight": "500",
+          "status": "unloaded"
+        },
+        {
+          "family": "Pretendard",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Pretendard",
+          "weight": "400",
+          "status": "unloaded"
+        },
+        {
+          "family": "Pretendard",
+          "weight": "500",
+          "status": "loaded"
+        },
+        {
+          "family": "Pretendard",
+          "weight": "500",
+          "status": "unloaded"
+        },
+        {
+          "family": "Noto Serif JP",
+          "weight": "400 600",
+          "status": "unloaded"
+        }
+      ],
+      "resourceFonts": [
+        {
+          "name": "NotoSerifKR-Regular-latin.woff2",
+          "transferSize": 12004,
+          "encodedBodySize": 11704
+        },
+        {
+          "name": "BodoniModa-latin.woff2",
+          "transferSize": 24284,
+          "encodedBodySize": 23984
+        },
+        {
+          "name": "Pretendard-Regular-latin.woff2",
+          "transferSize": 9508,
+          "encodedBodySize": 9208
+        },
+        {
+          "name": "Pretendard-Medium-latin.woff2",
+          "transferSize": 9664,
+          "encodedBodySize": 9364
+        },
+        {
+          "name": "NotoSerifKR-Medium-latin.woff2",
+          "transferSize": 11420,
+          "encodedBodySize": 11120
+        }
+      ],
+      "wordmarkRendered": {
+        "w": 678,
+        "h": 159,
+        "fontSize": "194.4px"
+      },
+      "errors": []
+    },
+    "ja": {
+      "responses": [
+        [
+          "BodoniModa-latin.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ],
+        [
+          "NotoSerifJP-Regular.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ],
+        [
+          "NotoSerifKR-Medium-latin.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ],
+        [
+          "NotoSerifKR-Regular-latin.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ],
+        [
+          "Pretendard-Medium-latin.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ],
+        [
+          "Pretendard-Regular-latin.woff2",
+          {
+            "status": 200,
+            "ct": "font/woff2"
+          }
+        ]
+      ],
+      "all_200": true,
+      "loaded_files": [
+        "BodoniModa-latin.woff2",
+        "NotoSerifJP-Regular.woff2",
+        "NotoSerifKR-Medium-latin.woff2",
+        "NotoSerifKR-Regular-latin.woff2",
+        "Pretendard-Medium-latin.woff2",
+        "Pretendard-Regular-latin.woff2"
+      ],
+      "bodyFont": "\"Noto Serif KR\", \"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif JP\", serif",
+      "wordmarkFont": "\"Bodoni Moda\", \"Noto Serif KR\", \"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif JP\", serif",
+      "checks": {
+        "bodoni": true,
+        "notoKR400": true,
+        "notoKR500": true,
+        "pretendard": true,
+        "notoJP": true
+      },
+      "opticalSizing": "none",
+      "fontSynthesis": "weight style small-caps",
+      "faces": [
+        {
+          "family": "Bodoni Moda",
+          "weight": "400 900",
+          "status": "loaded"
+        },
+        {
+          "family": "Noto Serif KR",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Noto Serif KR",
+          "weight": "400",
+          "status": "unloaded"
+        },
+        {
+          "family": "Noto Serif KR",
+          "weight": "500",
+          "status": "loaded"
+        },
+        {
+          "family": "Noto Serif KR",
+          "weight": "500",
+          "status": "unloaded"
+        },
+        {
+          "family": "Pretendard",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Pretendard",
+          "weight": "400",
+          "status": "unloaded"
+        },
+        {
+          "family": "Pretendard",
+          "weight": "500",
+          "status": "loaded"
+        },
+        {
+          "family": "Pretendard",
+          "weight": "500",
+          "status": "unloaded"
+        },
+        {
+          "family": "Noto Serif JP",
+          "weight": "400 600",
+          "status": "loaded"
+        }
+      ],
+      "resourceFonts": [
+        {
+          "name": "BodoniModa-latin.woff2",
+          "transferSize": 24284,
+          "encodedBodySize": 23984
+        },
+        {
+          "name": "NotoSerifJP-Regular.woff2",
+          "transferSize": 90076,
+          "encodedBodySize": 89776
+        },
+        {
+          "name": "NotoSerifKR-Regular-latin.woff2",
+          "transferSize": 12004,
+          "encodedBodySize": 11704
+        },
+        {
+          "name": "Pretendard-Medium-latin.woff2",
+          "transferSize": 9664,
+          "encodedBodySize": 9364
+        },
+        {
+          "name": "Pretendard-Regular-latin.woff2",
+          "transferSize": 9508,
+          "encodedBodySize": 9208
+        },
+        {
+          "name": "NotoSerifKR-Medium-latin.woff2",
+          "transferSize": 11420,
+          "encodedBodySize": 11120
+        }
+      ],
+      "wordmarkRendered": {
+        "w": 678,
+        "h": 159,
+        "fontSize": "194.4px"
+      },
+      "errors": []
+    }
+  },
+  "desktop": {
+    "ko": {
+      "basic": {
+        "lang": "ko",
+        "title": "nomore — nothing is more · 서울 연희동",
+        "desc": "서울 서대문구 연희동의 오래된 붉은 벽돌집을 고쳐 낸 2인 스테이, nomore. 1층 nomore와 복층·루프탑 객실 nomore wander.",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "heroHeight": 900,
+        "wordmarkSize": "194.4px",
+        "h1": 1,
+        "infoOpen": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "sticky": "sticky",
+        "title_ok": true,
+        "desc_ok": true
+      },
+      "header_top_solid": false,
+      "header_scrolled": {
+        "solid": true,
+        "current": [
+          "story"
+        ]
+      },
+      "images": {
+        "count": 26,
+        "broken": []
+      },
+      "tabs": {
+        "after_click_tab1": {
+          "selected": "true",
+          "tab1Tabindex": "0",
+          "visible": [
+            "1"
+          ],
+          "visibleName": "nomore wander"
+        },
+        "after_arrow_left": {
+          "selected": "true",
+          "focused": "0",
+          "visible": [
+            "0"
+          ]
+        }
+      },
+      "lightbox": {
+        "open": {
+          "hidden": false,
+          "counter": "01 / 09",
+          "cap": "nomore — 큰 창가에 앉아 밖을 바라보는 사람",
+          "imgOk": true,
+          "alt": "큰 창가에 앉아 밖을 바라보는 사람",
+          "alt_matches_first_photo": true,
+          "counter_expected": "01 / 09",
+          "counter_ok": true
+        },
+        "next_counter": "02 / 09",
+        "next_alt_matches_second_photo": true,
+        "prev_counter": "01 / 09",
+        "closed_hidden": true,
+        "plan": {
+          "counter": "09 / 09",
+          "cap": "nomore — 평면도 · 평면도 · 41㎡",
+          "alt": "1층 nomore 평면도",
+          "imgOk": true,
+          "counter_ok": true,
+          "alt_ok": true,
+          "cap_ok": true
+        },
+        "room2_open": {
+          "counter": "01 / 10",
+          "alt": "낮의 루프탑 데크와 서울의 스카이라인",
+          "counter_ok": true
+        }
+      },
+      "anchor_click": {
+        "hash": "#hours",
+        "top": 84,
+        "scrollY": 4429,
+        "ok": true
+      },
+      "lang_links": [
+        {
+          "lang": "ko",
+          "href": "/",
+          "active": true,
+          "current": "page"
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "active": false,
+          "current": null
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/",
+          "active": false,
+          "current": null
+        }
+      ],
+      "lang_flow": {
+        "hash_preserved": true,
+        "target": "en",
+        "after_click": {
+          "path": "/en/",
+          "lang": "en",
+          "title": "nomore — nothing is more · Yeonhui-dong, Seoul"
+        }
+      },
+      "errors": [],
+      "http_errors": []
+    },
+    "en": {
+      "basic": {
+        "lang": "en",
+        "title": "nomore — nothing is more · Yeonhui-dong, Seoul",
+        "desc": "nomore is a two-guest stay in a restored red-brick house in Yeonhui-dong, Seoul. nomore on the first floor, and the duplex nomore wander with a private rooftop.",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "heroHeight": 900,
+        "wordmarkSize": "194.4px",
+        "h1": 1,
+        "infoOpen": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "sticky": "sticky",
+        "title_ok": true,
+        "desc_ok": true
+      },
+      "header_top_solid": false,
+      "header_scrolled": {
+        "solid": true,
+        "current": [
+          "story"
+        ]
+      },
+      "images": {
+        "count": 26,
+        "broken": []
+      },
+      "tabs": {
+        "after_click_tab1": {
+          "selected": "true",
+          "tab1Tabindex": "0",
+          "visible": [
+            "1"
+          ],
+          "visibleName": "nomore wander"
+        },
+        "after_arrow_left": {
+          "selected": "true",
+          "focused": "0",
+          "visible": [
+            "0"
+          ]
+        }
+      },
+      "lightbox": {
+        "open": {
+          "hidden": false,
+          "counter": "01 / 09",
+          "cap": "nomore — A person sitting by the large window",
+          "imgOk": true,
+          "alt": "A person sitting by the large window",
+          "alt_matches_first_photo": true,
+          "counter_expected": "01 / 09",
+          "counter_ok": true
+        },
+        "next_counter": "02 / 09",
+        "next_alt_matches_second_photo": true,
+        "prev_counter": "01 / 09",
+        "closed_hidden": true,
+        "plan": {
+          "counter": "09 / 09",
+          "cap": "nomore — Floor plan · Plan · 41 m²",
+          "alt": "Floor plan of nomore on the first floor",
+          "imgOk": true,
+          "counter_ok": true,
+          "alt_ok": true,
+          "cap_ok": true
+        },
+        "room2_open": {
+          "counter": "01 / 10",
+          "alt": "The rooftop deck and Seoul skyline by day",
+          "counter_ok": true
+        }
+      },
+      "anchor_click": {
+        "hash": "#hours",
+        "top": 84,
+        "scrollY": 4458,
+        "ok": true
+      },
+      "lang_links": [
+        {
+          "lang": "ko",
+          "href": "/",
+          "active": false,
+          "current": null
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "active": true,
+          "current": "page"
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/",
+          "active": false,
+          "current": null
+        }
+      ],
+      "lang_flow": {
+        "target": "ja",
+        "after_click": {
+          "path": "/ja/",
+          "lang": "ja",
+          "title": "nomore — nothing is more · ソウル 延禧洞"
+        }
+      },
+      "errors": [],
+      "http_errors": []
+    },
+    "ja": {
+      "basic": {
+        "lang": "ja",
+        "title": "nomore — nothing is more · ソウル 延禧洞",
+        "desc": "ソウル市西大門区延禧洞の古い赤レンガの家を改修した、2名定員のステイ nomore。1階のnomoreと、専用ルーフトップ付きメゾネットのnomore wander。",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "heroHeight": 900,
+        "wordmarkSize": "194.4px",
+        "h1": 1,
+        "infoOpen": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "sticky": "sticky",
+        "title_ok": true,
+        "desc_ok": true
+      },
+      "header_top_solid": false,
+      "header_scrolled": {
+        "solid": true,
+        "current": [
+          "story"
+        ]
+      },
+      "images": {
+        "count": 26,
+        "broken": []
+      },
+      "tabs": {
+        "after_click_tab1": {
+          "selected": "true",
+          "tab1Tabindex": "0",
+          "visible": [
+            "1"
+          ],
+          "visibleName": "nomore wander"
+        },
+        "after_arrow_left": {
+          "selected": "true",
+          "focused": "0",
+          "visible": [
+            "0"
+          ]
+        }
+      },
+      "lightbox": {
+        "open": {
+          "hidden": false,
+          "counter": "01 / 09",
+          "cap": "nomore — 大きな窓辺に座り外を眺める人",
+          "imgOk": true,
+          "alt": "大きな窓辺に座り外を眺める人",
+          "alt_matches_first_photo": true,
+          "counter_expected": "01 / 09",
+          "counter_ok": true
+        },
+        "next_counter": "02 / 09",
+        "next_alt_matches_second_photo": true,
+        "prev_counter": "01 / 09",
+        "closed_hidden": true,
+        "plan": {
+          "counter": "09 / 09",
+          "cap": "nomore — 平面図 · 平面図・41㎡",
+          "alt": "1階nomoreの平面図",
+          "imgOk": true,
+          "counter_ok": true,
+          "alt_ok": true,
+          "cap_ok": true
+        },
+        "room2_open": {
+          "counter": "01 / 10",
+          "alt": "昼のルーフトップデッキとソウルの街並み",
+          "counter_ok": true
+        }
+      },
+      "anchor_click": {
+        "hash": "#hours",
+        "top": 84,
+        "scrollY": 4495,
+        "ok": true
+      },
+      "lang_links": [
+        {
+          "lang": "ko",
+          "href": "/",
+          "active": false,
+          "current": null
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "active": false,
+          "current": null
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/",
+          "active": true,
+          "current": "page"
+        }
+      ],
+      "lang_flow": {
+        "target": "ko",
+        "after_click": {
+          "path": "/",
+          "lang": "ko",
+          "title": "nomore — nothing is more · 서울 연희동"
+        }
+      },
+      "errors": [],
+      "http_errors": []
+    }
+  },
+  "mobile": {
+    "ko": {
+      "basic": {
+        "lang": "ko",
+        "title": "nomore — nothing is more · 서울 연희동",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 10264,
+        "mobileBar": true,
+        "desktopReserve": false,
+        "primaryNav": false,
+        "heroHeight": 844,
+        "wordmarkSize": "95.55px",
+        "tabs": 2,
+        "infoOpen": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "tabSub": "1F · 프라이빗 스테이"
+      },
+      "images": {
+        "count": 26,
+        "broken": []
+      },
+      "accordion": {
+        "initial": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "after_click_second": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "menu": {
+        "open": {
+          "hidden": false,
+          "isOpen": true,
+          "expanded": "true",
+          "links": [
+            "#story",
+            "#spaces",
+            "#hours",
+            "#voices",
+            "#info"
+          ]
+        },
+        "closed_by_escape": true,
+        "closed_by_link": {
+          "hidden": true,
+          "hash": "#spaces",
+          "expanded": "false"
+        }
+      },
+      "lightbox": {
+        "open": {
+          "hidden": false,
+          "counter": "01 / 09",
+          "imgOk": true,
+          "alt": "큰 창가에 앉아 밖을 바라보는 사람",
+          "alt_matches_first_photo": true,
+          "counter_ok": true
+        },
+        "next_counter": "02 / 09",
+        "closed": true
+      },
+      "errors": [],
+      "http_errors": []
+    },
+    "en": {
+      "basic": {
+        "lang": "en",
+        "title": "nomore — nothing is more · Yeonhui-dong, Seoul",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 10974,
+        "mobileBar": true,
+        "desktopReserve": false,
+        "primaryNav": false,
+        "heroHeight": 844,
+        "wordmarkSize": "95.55px",
+        "tabs": 2,
+        "infoOpen": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "tabSub": "1F · Private stay"
+      },
+      "images": {
+        "count": 26,
+        "broken": []
+      },
+      "accordion": {
+        "initial": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "after_click_second": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "menu": {
+        "open": {
+          "hidden": false,
+          "isOpen": true,
+          "expanded": "true",
+          "links": [
+            "#story",
+            "#spaces",
+            "#hours",
+            "#voices",
+            "#info"
+          ]
+        },
+        "closed_by_escape": true,
+        "closed_by_link": {
+          "hidden": true,
+          "hash": "#spaces",
+          "expanded": "false"
+        }
+      },
+      "lightbox": {
+        "open": {
+          "hidden": false,
+          "counter": "01 / 09",
+          "imgOk": true,
+          "alt": "A person sitting by the large window",
+          "alt_matches_first_photo": true,
+          "counter_ok": true
+        },
+        "next_counter": "02 / 09",
+        "closed": true
+      },
+      "errors": [],
+      "http_errors": []
+    },
+    "ja": {
+      "basic": {
+        "lang": "ja",
+        "title": "nomore — nothing is more · ソウル 延禧洞",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 10634,
+        "mobileBar": true,
+        "desktopReserve": false,
+        "primaryNav": false,
+        "heroHeight": 844,
+        "wordmarkSize": "95.55px",
+        "tabs": 2,
+        "infoOpen": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "tabSub": "1F・プライベートステイ"
+      },
+      "images": {
+        "count": 26,
+        "broken": []
+      },
+      "accordion": {
+        "initial": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "after_click_second": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "menu": {
+        "open": {
+          "hidden": false,
+          "isOpen": true,
+          "expanded": "true",
+          "links": [
+            "#story",
+            "#spaces",
+            "#hours",
+            "#voices",
+            "#info"
+          ]
+        },
+        "closed_by_escape": true,
+        "closed_by_link": {
+          "hidden": true,
+          "hash": "#spaces",
+          "expanded": "false"
+        }
+      },
+      "lightbox": {
+        "open": {
+          "hidden": false,
+          "counter": "01 / 09",
+          "imgOk": true,
+          "alt": "大きな窓辺に座り外を眺める人",
+          "alt_matches_first_photo": true,
+          "counter_ok": true
+        },
+        "next_counter": "02 / 09",
+        "closed": true
+      },
+      "errors": [],
+      "http_errors": []
+    }
+  },
+  "dark": {
+    "ko": {
+      "bg": "rgb(25, 26, 25)",
+      "ink": "rgb(220, 222, 224)",
+      "errors": [],
+      "http_errors": []
+    }
+  },
+  "not_found_screenshot_errors": [],
+  "screenshots": [
+    "preview/d-ko-01-hero.jpg",
+    "preview/d-ko-02-story.jpg",
+    "preview/d-ko-03-spaces.jpg",
+    "preview/d-ko-04-spaces-room2.jpg",
+    "preview/d-ko-05-hours.jpg",
+    "preview/d-ko-06-voices.jpg",
+    "preview/d-ko-07-info.jpg",
+    "preview/d-ko-08-contact.jpg",
+    "preview/d-ko-09-footer.jpg",
+    "preview/d-ko-10-lightbox.jpg",
+    "preview/m-ko-01-hero.jpg",
+    "preview/m-ko-02-story.jpg",
+    "preview/m-ko-03-spaces.jpg",
+    "preview/m-ko-04-spaces-room2.jpg",
+    "preview/m-ko-05-hours.jpg",
+    "preview/m-ko-06-voices.jpg",
+    "preview/m-ko-07-info.jpg",
+    "preview/m-ko-08-contact.jpg",
+    "preview/m-ko-09-footer.jpg",
+    "preview/m-ko-10-menu.jpg",
+    "preview/m-ko-11-lightbox.jpg",
+    "preview/d-en-01-hero.jpg",
+    "preview/d-en-02-story.jpg",
+    "preview/d-en-03-spaces.jpg",
+    "preview/d-en-04-spaces-room2.jpg",
+    "preview/d-en-05-hours.jpg",
+    "preview/d-en-06-voices.jpg",
+    "preview/d-en-07-info.jpg",
+    "preview/d-en-08-contact.jpg",
+    "preview/d-en-09-footer.jpg",
+    "preview/d-en-10-lightbox.jpg",
+    "preview/m-en-01-hero.jpg",
+    "preview/m-en-02-story.jpg",
+    "preview/m-en-03-spaces.jpg",
+    "preview/m-en-04-spaces-room2.jpg",
+    "preview/m-en-05-hours.jpg",
+    "preview/m-en-06-voices.jpg",
+    "preview/m-en-07-info.jpg",
+    "preview/m-en-08-contact.jpg",
+    "preview/m-en-09-footer.jpg",
+    "preview/m-en-10-menu.jpg",
+    "preview/m-en-11-lightbox.jpg",
+    "preview/d-ja-01-hero.jpg",
+    "preview/d-ja-02-story.jpg",
+    "preview/d-ja-03-spaces.jpg",
+    "preview/d-ja-04-spaces-room2.jpg",
+    "preview/d-ja-05-hours.jpg",
+    "preview/d-ja-06-voices.jpg",
+    "preview/d-ja-07-info.jpg",
+    "preview/d-ja-08-contact.jpg",
+    "preview/d-ja-09-footer.jpg",
+    "preview/d-ja-10-lightbox.jpg",
+    "preview/m-ja-01-hero.jpg",
+    "preview/m-ja-02-story.jpg",
+    "preview/m-ja-03-spaces.jpg",
+    "preview/m-ja-04-spaces-room2.jpg",
+    "preview/m-ja-05-hours.jpg",
+    "preview/m-ja-06-voices.jpg",
+    "preview/m-ja-07-info.jpg",
+    "preview/m-ja-08-contact.jpg",
+    "preview/m-ja-09-footer.jpg",
+    "preview/m-ja-10-menu.jpg",
+    "preview/m-ja-11-lightbox.jpg",
+    "preview/d-dark-ko-01-hero.jpg",
+    "preview/d-dark-ko-02-story.jpg",
+    "preview/d-dark-ko-03-spaces.jpg",
+    "preview/d-dark-ko-04-info.jpg",
+    "preview/d-404.jpg",
+    "preview/m-404.jpg"
+  ],
+  "no_js": {
+    "ko": {
+      "keys_in_visible_text": {
+        "오래된 붉은 벽돌집을,": true,
+        "2층의 nomore wander는 두 분이 머무는 복층 객실입니다": true,
+        "공간은 만들어지는 것보다, 머무른 사람들의 시간으로 조": true,
+        "머무는 데 필요한 것들.": true
+      },
+      "all_keys_visible": true,
+      "jsClass": false,
+      "tabsDisplay": "none",
+      "panel2Display": "grid",
+      "panel2VisibleText": 631,
+      "infoOpen": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "infoTextLen": 986,
+      "bodyTextLen": 4549,
+      "menuBtnDisplay": "none"
+    },
+    "en": {
+      "keys_in_visible_text": {
+        "An old red-brick house,": true,
+        "The second-floor duplex nomore wande": true,
+        "Perhaps a space is not finishe": true,
+        "Things you need to know.": true
+      },
+      "all_keys_visible": true,
+      "jsClass": false,
+      "tabsDisplay": "none",
+      "panel2Display": "grid",
+      "panel2VisibleText": 1119,
+      "infoOpen": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "infoTextLen": 1890,
+      "bodyTextLen": 8356,
+      "menuBtnDisplay": "none"
+    },
+    "ja": {
+      "keys_in_visible_text": {
+        "古い赤レンガの家を、": true,
+        "2階のnomore wanderは、お二人でお泊まりいただくメゾネットタ": true,
+        "空間はつくられた瞬間に完成するのではなく、そこに滞在した人々": true,
+        "滞在に必要なこと。": true
+      },
+      "all_keys_visible": true,
+      "jsClass": false,
+      "tabsDisplay": "none",
+      "panel2Display": "grid",
+      "panel2VisibleText": 660,
+      "infoOpen": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "infoTextLen": 913,
+      "bodyTextLen": 4476,
+      "menuBtnDisplay": "none"
+    }
+  },
+  "sizes": {
+    "disk_bytes": {
+      "index.html": 42679,
+      "en/index.html": 41536,
+      "ja/index.html": 44592,
+      "404.html": 2503,
+      "assets/site.css": 38334,
+      "assets/app.js": 10433,
+      "robots.txt": 75,
+      "sitemap.xml": 1719,
+      "llms.txt": 2274,
+      "fonts_all": 266290,
+      "images_all": 3912913,
+      "images_original_26": 3552098,
+      "dist_total": 4377112
+    },
+    "first_load": {
+      "ko": {
+        "groups_decoded_bytes": {
+          "html": 42679,
+          "css": 38334,
+          "js": 10433,
+          "font": 170288,
+          "image": 1142041,
+          "other": 0
+        },
+        "initial_html_css_js_fonts": 261734,
+        "initial_total_including_loaded_images": 1403775,
+        "loaded_files": {
+          "font": [
+            "BodoniModa-latin.woff2",
+            "NotoSerifKR-Medium-korean.woff2",
+            "NotoSerifKR-Medium-latin.woff2",
+            "NotoSerifKR-Regular-korean.woff2",
+            "NotoSerifKR-Regular-latin.woff2",
+            "Pretendard-Medium-korean.woff2",
+            "Pretendard-Medium-latin.woff2",
+            "Pretendard-Regular-korean.woff2",
+            "Pretendard-Regular-latin.woff2"
+          ],
+          "css": [
+            "site.css"
+          ],
+          "js": [
+            "app.js"
+          ],
+          "image": [
+            "hero-rooftop-dusk.jpg",
+            "nomore-01-window.jpg",
+            "nomore-02-dining.jpg",
+            "nomore-03-bedroom.jpg",
+            "nomore-04-table.jpg",
+            "nomore-05-kitchen.jpg",
+            "nomore-06-sofa.jpg",
+            "plan-nomore.png",
+            "story-brick-hillside.jpg",
+            "story-window-table.jpg"
+          ]
+        },
+        "non_local_requests": [],
+        "errors": []
+      },
+      "en": {
+        "groups_decoded_bytes": {
+          "html": 41536,
+          "css": 38334,
+          "js": 10433,
+          "font": 65380,
+          "image": 1142041,
+          "other": 0
+        },
+        "initial_html_css_js_fonts": 155683,
+        "initial_total_including_loaded_images": 1297724,
+        "loaded_files": {
+          "font": [
+            "BodoniModa-latin.woff2",
+            "NotoSerifKR-Medium-latin.woff2",
+            "NotoSerifKR-Regular-latin.woff2",
+            "Pretendard-Medium-latin.woff2",
+            "Pretendard-Regular-latin.woff2"
+          ],
+          "css": [
+            "site.css"
+          ],
+          "js": [
+            "app.js"
+          ],
+          "image": [
+            "hero-rooftop-dusk.jpg",
+            "nomore-01-window.jpg",
+            "nomore-02-dining.jpg",
+            "nomore-03-bedroom.jpg",
+            "nomore-04-table.jpg",
+            "nomore-05-kitchen.jpg",
+            "nomore-06-sofa.jpg",
+            "plan-nomore.png",
+            "story-brick-hillside.jpg",
+            "story-window-table.jpg"
+          ]
+        },
+        "non_local_requests": [],
+        "errors": []
+      },
+      "ja": {
+        "groups_decoded_bytes": {
+          "html": 44592,
+          "css": 38334,
+          "js": 10433,
+          "font": 155156,
+          "image": 1142041,
+          "other": 0
+        },
+        "initial_html_css_js_fonts": 248515,
+        "initial_total_including_loaded_images": 1390556,
+        "loaded_files": {
+          "font": [
+            "BodoniModa-latin.woff2",
+            "NotoSerifJP-Regular.woff2",
+            "NotoSerifKR-Medium-latin.woff2",
+            "NotoSerifKR-Regular-latin.woff2",
+            "Pretendard-Medium-latin.woff2",
+            "Pretendard-Regular-latin.woff2"
+          ],
+          "css": [
+            "site.css"
+          ],
+          "js": [
+            "app.js"
+          ],
+          "image": [
+            "hero-rooftop-dusk.jpg",
+            "nomore-01-window.jpg",
+            "nomore-02-dining.jpg",
+            "nomore-03-bedroom.jpg",
+            "nomore-04-table.jpg",
+            "nomore-05-kitchen.jpg",
+            "nomore-06-sofa.jpg",
+            "plan-nomore.png",
+            "story-brick-hillside.jpg",
+            "story-window-table.jpg"
+          ]
+        },
+        "non_local_requests": [],
+        "errors": []
+      }
+    }
+  },
+  "issues": [],
+  "all_ok": true
+}

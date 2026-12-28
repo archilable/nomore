@@ -1,0 +1,7 @@
+# Cloudflare Pages / Netlify redirects (only the aliases that matter)
+/kr       /           301
+/kr/*     /:splat     301
+/ko       /           301
+/ko/*     /:splat     301
+/jp       /ja/        301
+/jp/*     /ja/:splat  301
