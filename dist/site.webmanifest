@@ -1,14 +1,14 @@
 {
   "name": "nomore",
   "short_name": "nomore",
-  "description": "서울 서대문구 연희동의 오래된 붉은 벽돌집을 고쳐 낸 2인 스테이, nomore. 1층 nomore와 복층·루프탑 객실 nomore wander.",
+  "description": "서울 연희동 언덕의 빨간 벽돌집을 고친 2인 스테이 노모어. 1층 nomore와 루프탑이 딸린 2층 nomore wander.",
   "lang": "ko",
   "dir": "ltr",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#E6E7E4",
-  "theme_color": "#E6E7E4",
+  "background_color": "#ecedec",
+  "theme_color": "#ecedec",
   "icons": [
     {
       "src": "/icons/icon-192.png",

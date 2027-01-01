@@ -1,0 +1,75 @@
+{
+ "@context": "https://schema.org",
+ "@type": "LodgingBusiness",
+ "@id": "https://nomore.archilable.com/#lodging",
+ "name": "nomore",
+ "alternateName": "노모어",
+ "slogan": "nothing is more",
+ "url": "https://nomore.archilable.com/",
+ "inLanguage": "ko",
+ "logo": "https://nomore.archilable.com/icons/icon-512.png",
+ "image": [
+  "https://nomore.archilable.com/images/hero-day.jpg",
+  "https://nomore.archilable.com/images/hero-night.jpg",
+  "https://nomore.archilable.com/images/f1-dining.jpg",
+  "https://nomore.archilable.com/images/f2-roof.jpg"
+ ],
+ "telephone": "+82-10-2936-0677",
+ "email": "nomore.wander@gmail.com",
+ "priceRange": "₩220,000 – ₩270,000",
+ "currenciesAccepted": "KRW",
+ "address": {
+  "@type": "PostalAddress",
+  "addressRegion": "서울특별시",
+  "addressLocality": "서대문구 연희동",
+  "addressCountry": "KR"
+ },
+ "checkinTime": "16:00",
+ "checkoutTime": "11:00",
+ "numberOfRooms": 2,
+ "petsAllowed": false,
+ "smokingAllowed": false,
+ "availableLanguage": [
+  "ko",
+  "en",
+  "ja"
+ ],
+ "amenityFeature": [
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "Wi-Fi",
+   "value": true
+  },
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "Private kitchen",
+   "value": true
+  },
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "Private bathroom",
+   "value": true
+  },
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "Bluetooth speaker",
+   "value": true
+  },
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "TV",
+   "value": true
+  },
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "Hand-drip coffee and tea",
+   "value": true
+  }
+ ],
+ "sameAs": [
+  "https://www.instagram.com/nomore_wander/",
+  "https://www.stayfolio.com/findstay/nomore",
+  "https://www.stayfolio.com/en/findstay/nomore",
+  "https://www.stayfolio.jp/findstay/nomore"
+ ]
+}

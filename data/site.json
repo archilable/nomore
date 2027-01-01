@@ -138,9 +138,9 @@
         }
       ],
       "amenities": {
-        "ko": "전용 주방, 식기, 조리도구, 와인잔, 핸드드립 커피 도구, 토스터, 블루투스 스피커, TV, Wi-Fi, 헤어드라이어, 샴푸·컨디셔너·바디워시·핸드워시, 타월",
-        "en": "Private kitchen, dishes, cookware, wine glasses, hand-drip coffee tools, toaster, Bluetooth speaker, TV, Wi-Fi, hairdryer, shampoo, conditioner, body wash, hand wash, towels",
-        "ja": "専用キッチン、食器、調理器具、ワイングラス、ハンドドリップ器具、トースター、Bluetoothスピーカー、TV、Wi-Fi、ドライヤー、シャンプー・コンディショナー・ボディソープ・ハンドソープ、タオル"
+        "ko": "전용 주방, 식기, 조리도구, 와인잔, 핸드드립 커피 도구와 원두, 에디션덴마크 디카페인 차, 전기포트, 토스터, 블루투스 스피커, TV, Wi-Fi, 헤어드라이어, 샴푸·컨디셔너·바디워시·핸드워시, 타월",
+        "en": "Private kitchen, dishes, cookware, wine glasses, hand-drip coffee tools and beans, Edition Denmark decaffeinated tea, electric kettle, toaster, Bluetooth speaker, TV, Wi-Fi, hairdryer, shampoo, conditioner, body wash, hand wash, towels",
+        "ja": "専用キッチン、食器、調理器具、ワイングラス、ハンドドリップ器具とコーヒー豆、Edition Denmarkのデカフェティー、電気ケトル、トースター、Bluetoothスピーカー、TV、Wi-Fi、ドライヤー、シャンプー・コンディショナー・ボディソープ・ハンドソープ、タオル"
       },
       "photos": [
         {
@@ -329,9 +329,9 @@
         }
       ],
       "amenities": {
-        "ko": "전용 주방, 식기, 조리도구, 와인잔, 핸드드립 커피 도구, 토스터, 블루투스 스피커, TV, Wi-Fi, 헤어드라이어, 샴푸·컨디셔너·바디워시·핸드워시, 타월",
-        "en": "Private kitchen, dishes, cookware, wine glasses, hand-drip coffee tools, toaster, Bluetooth speaker, TV, Wi-Fi, hairdryer, shampoo, conditioner, body wash, hand wash, towels",
-        "ja": "専用キッチン、食器、調理器具、ワイングラス、ハンドドリップ器具、トースター、Bluetoothスピーカー、TV、Wi-Fi、ドライヤー、シャンプー・コンディショナー・ボディソープ・ハンドソープ、タオル"
+        "ko": "전용 주방, 식기, 조리도구, 와인잔, 핸드드립 커피 도구와 원두, 에디션덴마크 디카페인 차, 전기포트, 토스터, 블루투스 스피커, TV, Wi-Fi, 헤어드라이어, 샴푸·컨디셔너·바디워시·핸드워시, 타월",
+        "en": "Private kitchen, dishes, cookware, wine glasses, hand-drip coffee tools and beans, Edition Denmark decaffeinated tea, electric kettle, toaster, Bluetooth speaker, TV, Wi-Fi, hairdryer, shampoo, conditioner, body wash, hand wash, towels",
+        "ja": "専用キッチン、食器、調理器具、ワイングラス、ハンドドリップ器具とコーヒー豆、Edition Denmarkのデカフェティー、電気ケトル、トースター、Bluetoothスピーカー、TV、Wi-Fi、ドライヤー、シャンプー・コンディショナー・ボディソープ・ハンドソープ、タオル"
       },
       "photos": [
         {
@@ -613,7 +613,7 @@
       "name": {
         "ko": "오쿠라",
         "en": "Okura",
-        "ja": "オクラ"
+        "ja": "okura"
       },
       "category": {
         "ko": "가정식",
