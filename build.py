@@ -19,7 +19,7 @@ class P:
     def pic(s,n,alt='',lazy=1,sizes=''):
         w,h=SZ[n];ss=''
         if n[0]=='f' and w==900:ss=''
-        return f'<img src="{s.i}{n}.jpg" width="{w}" height="{h}" alt="{E(s(alt),1)}"'+(' loading="lazy" decoding="async"' if lazy else ' fetchpriority="high"')+'>'
+        return f'<img src="{s.i}{n}.webp" width="{w}" height="{h}" alt="{E(s(alt),1)}"'+(' loading="lazy" decoding="async"' if lazy else ' fetchpriority="high"')+'>'
     def langs(s,c=''):
         n={'ko':'한국어','en':'English','ja':'日本語'};a={'ko':'KO','en':'EN','ja':'JA'}
         return f'<div class="lang {c}">'+''.join(f'<span aria-current="true" lang="{x}" aria-label="{n[x]}">{a[x]}</span>' if x==s.l else f'<a href="{PATH[x]}" data-lang="{x}" hreflang="{x}" lang="{x}" aria-label="{n[x]}">{a[x]}</a>' for x in LANG)+'</div>'
@@ -30,7 +30,7 @@ class P:
 <header class="top"><a class="home" href="#top" aria-label="nomore">{wm()}</a><nav class="pc">{nav}</nav><div class="r">{s.langs()}<a class="bk" href="{BK[s.l]}" {NEW}>{s(t.BOOK)}</a><button class="mb" type="button" aria-expanded="false" aria-controls="menu" aria-label="{s(t.MENU)}"><i></i><i></i></button></div></header>
 <div class="menu" id="menu" hidden><nav>{mn}</nav><div class="mf"><a class="mbk" href="{BK[s.l]}" {NEW}>{s(t.BOOKL)}</a><p><a href="{LK['instagram']}" {NEW}>{LK['instagramHandle']}</a><a href="mailto:{LK['email']}">{LK['email']}</a><a href="{LK['phoneHref']}">{LK['phone']}</a></p></div></div>'''
     def hero(s):
-        return f'''<section class="hero" id="top"><div class="frame"><div class="stage"><img class="d" src="{s.i}hero-day.jpg" width="1600" height="1120" alt="{E(s(t.HERO_ALT),1)}" fetchpriority="high"><img class="n" src="{s.i}hero-night.jpg" width="1600" height="1120" alt=""><a class="tag t2" href="#wander"><b>nomore wander</b>{s(t.F2)}</a><a class="tag t1" href="#nomore"><b>nomore</b>{s(t.F1)}</a></div></div>
+        return f'''<section class="hero" id="top"><div class="frame"><div class="stage"><img class="d" src="{s.i}hero-day.webp" width="1600" height="1120" alt="{E(s(t.HERO_ALT),1)}" fetchpriority="high"><img class="n" src="{s.i}hero-night.webp" width="1600" height="1120" alt=""><a class="tag t2" href="#wander"><b>nomore wander</b>{s(t.F2)}</a><a class="tag t1" href="#nomore"><b>nomore</b>{s(t.F1)}</a></div></div>
 <div class="say"><h1>{wm('big')}<span class="vh">nomore</span></h1><p class="key" lang="en">Nothing is More.</p><p>{s(t.HERO_P)}</p></div>
 <div class="sw"><p>{s(t.LIT)}</p><div role="group"><button type="button" data-t="day" aria-pressed="false">{s(t.DAY)}</button><button type="button" data-t="night" aria-pressed="true">{s(t.NIGHT)}</button></div></div><a class="cue" href="#story" aria-label="{s(t.DOWN)}"></a></section>'''
     def story(s):
@@ -42,7 +42,7 @@ class P:
         return f'''<figure class="plan {k}"><svg viewBox="{p['box']}" role="group" aria-label="{s(t.PLAN)}"><g class="ln">{p['lines']}</g><path class="wl" d="{p['walls']}"/><g class="lb"><g class="pl">{''.join(lb(*q) for q in p['plain'])}</g>{sp}</g></svg><figcaption>{s(t.PLANHINT)}</figcaption></figure>'''
     def room(s,r):
         n=f"{r['rate']:,}";am=O['rooms'][0]['amenities'] if r['k']=='f1' else O['rooms'][1]['amenities'];am=s(am).replace('·',', ').replace('・','、').replace('Wi-Fi','Wi\u2011Fi')
-        N=len(r['g'])+1;ph=lambda f,c='',m='':f'<a class="ph {c}" href="{s.i}{f}-l.jpg" data-g="{r["k"]}" data-f="{f}">{s.pic(f,t.CAP[f])}{m}</a>'
+        N=len(r['g'])+1;ph=lambda f,c='',m='':f'<a class="ph {c}" href="{s.i}{f}-l.webp" data-g="{r["k"]}" data-f="{f}">{s.pic(f,t.CAP[f])}{m}</a>'
         dl=''.join(f'<div><dt>{s(a)}</dt><dd>{s(b)}</dd></div>' for a,b in [(t.L['rate'],s(t.FROM).format(n)),(t.L['size'],f"{r['m']}㎡"),(t.L['guests'],t.V['guests']),(t.L['bed'],t.V['bed']),(t.L['has'],r['has']),(t.L['time'],t.V['time']),(t.L['am'],am)])
         return f'''<article class="room" id="{r['id']}" data-bar="{r['name']}|{E(s(t.FROM).format(n),1)}">{ph(r['lead'],'lead',f'<span class="more">{s(t.MORE).format(N)}</span>')}
 <div class="rh"><h3>{r['name']}</h3><p>{s(r['floor'])}</p></div>
@@ -111,7 +111,7 @@ else:
 <meta name="description" content="{D}"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="naver-site-verification" content="7c4d9ff3ce313d9b1c90fcc582481a7c0b4fe7de">
 <link rel="canonical" href="{u}">{alt}
 {icon}
-<link rel="preload" as="image" href="/images/hero-day.jpg" fetchpriority="high"><link rel="preload" as="font" type="font/woff2" href="/fonts/{'ptj' if l=='ja' else 'pt'}-400.woff2" crossorigin>
+<link rel="preload" as="image" href="/images/hero-day.webp" fetchpriority="high"><link rel="preload" as="font" type="font/woff2" href="/fonts/{'ptj' if l=='ja' else 'pt'}-400.woff2" crossorigin>
 <meta property="og:type" content="website"><meta property="og:site_name" content="nomore"><meta property="og:title" content="{T}"><meta property="og:description" content="{D}"><meta property="og:url" content="{u}"><meta property="og:locale" content="{LOC[l]}">{''.join(f'<meta property="og:locale:alternate" content="{LOC[x]}">' for x in LANG if x!=l)}
 <meta property="og:image" content="{OG}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{E(t.HERO_ALT[l],1)}"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>'''

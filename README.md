@@ -20,7 +20,7 @@ python3 build.py --preview  # 세 언어를 한 장에 담은 시안 preview/
 | 평면도와 누르는 점 | `data/plans.py` |
 | 검색 정보 | `data/text.py`(제목·설명), `data/seo/`, `src/static/llms.txt`, `src/static/sitemap.xml` |
 | 모양, 움직임 | `src/styles.css`, `src/app.js` |
-| 사진 | `src/images/`, 크기는 `data/sizes.json` |
+| 사진 | `src/images/` (WebP, 품질 78 안팎), 크기는 `data/sizes.json` |
 
 `dist/`는 직접 고치지 않습니다. 다시 만들면 지워집니다.
 
