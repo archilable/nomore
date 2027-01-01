@@ -41,7 +41,7 @@ DAY_P=T('오후 4시에 들어와 다음 날 11시에 나가기까지, 방에서
 NEXT=T('다음 날','Next day','翌日')
 TIMES=T('시간대','Times of day','時間帯')
 IN=T('방','In the room','部屋');OUT=T('동네','Neighbourhood','まち');STR=T('홍제천','Hongjecheon stream','洪済川')
-# (시각, 어디, 이름, 글, 가게). 글은 베니의 디자인트립·노모어 글에서 확인한 것만
+# (시각, 어디, 이름, 글, 가게). 글은 디자인트립·노모어 글에서 확인한 것만
 HOURS=[('16:00',IN,T('입실','Check-in','チェックイン'),T('오래된 문을 열면 둥근 식탁이 먼저 보입니다. 짐을 내려놓고 창가부터 둘러보세요.','Open the old door and the round table comes into view first. Put your bags down and start with the windows.','古い扉を開けると、まず丸い食卓が見えます。荷物を置いて、窓辺から見てまわってください。'),[]),
 ('18:00',IN,T('음악과 차, 노을','Music, tea and sunset','音楽とお茶、夕焼け'),T('음악을 틀고 물을 끓입니다. 에디션덴마크의 디카페인 차와 직접 내릴 원두가 준비되어 있습니다. 찻잔을 앞에 두고 창밖의 노을을 보는 동안, 서울의 시간이 천천히 느려집니다.','Put on some music and boil the water. Decaffeinated tea from Edition Denmark and coffee beans to brew yourself are ready for you. With a cup in front of you and the sunset outside the window, time in Seoul slows down.','音楽をかけて、お湯を沸かします。Edition Denmarkのデカフェティーと、自分で淹れるコーヒー豆を用意しています。カップを前に窓の外の夕焼けを眺めるうちに、ソウルの時間がゆっくりになっていきます。'),[]),
 ('19:00',OUT,T('연희동의 저녁','Dinner in Yeonhui-dong','延禧洞の夕食'),T('언덕을 내려가 저녁을 먹습니다. 정호영 셰프의 우동도, 화덕에서 막 구운 피자도 이 동네에 있습니다.','Walk down the hill for dinner. Chef Jung Ho-young’s udon and pizza straight from a wood-fired oven are both in this neighbourhood.','丘を下りて夕食へ。チョン・ホヨンシェフのうどんも、薪窯で焼きたてのピザも、このまちにあります。'),['우동카덴','루이지','위어도우']),

@@ -1,6 +1,5 @@
 """평면도: 스테이폴리오에 올라 있는 노모어 평면도(1200x800)를 선 그대로 다시 그린 것. 좌표는 원본 픽셀."""
 import json
-W=json.load(open('/home/user/tools/out/walls.json')) if False else None
 def r(x,y,w,h,q=0): return f'<rect x="{x}" y="{y}" width="{w}" height="{h}"'+(f' rx="{q}"' if q else '')+'/>'
 def l(*p): return ''.join(f'<path d="M{a} {b}L{c} {d}"/>' for a,b,c,d in p)
 def win(x1,y1,x2,y2,slide=False):
